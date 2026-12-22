@@ -1,7 +1,11 @@
-import AlmostWindow
-import ScaleOmega
-import FourierTransfer
-import ShiftMean
+module
+
+public import AlmostWindow
+public import ScaleOmega
+public import FourierTransfer
+public import ShiftMean
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

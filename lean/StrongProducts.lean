@@ -1,4 +1,8 @@
-import Korselt.Base
+module
+
+public import Korselt.Base
+
+@[expose] public section
 
 /-! A deterministic certificate for the strengthened two-sign condition.
 No bound on the parity of the weight is needed. -/

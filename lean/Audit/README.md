@@ -1,18 +1,29 @@
-# Reproducing the formal checks
+# Williams · Palomar preparation
 
-The [Linux log](linux11.log) and [machine-readable summary](Comparator.json)
-record the sandboxed run on 22 December 2026, 12:29:48–12:41:41 UTC.
-Debian 13.8 ARM64, Lean 4.35.0, Git 2.56.1, bubblewrap 0.12.0.
-The [manifest](../lake-manifest.json) pins Mathlib and its dependencies.
-The project files were introduced after external networking was disabled.
-No project build products or proof exports were supplied.
+The accompanying Lean formalization is partial. Its integer route proves
+a prime-supply implication from two analytic hypotheses. Dirichlet GRH
+is an additional hypothesis for the count and density consequences.
+The exponent 1−τ is matched only under the lower cutoff on the number of
+prime factors. No conclusion for a particular weight follows.
 
-## Run from the Lean project directory
+## What to read
 
-Use an isolated Linux environment with user namespaces and bubblewrap enabled.
-Prepare the public dependencies pinned by Lake first, and start with no
-project build directory. From the repository root, enter `lean/` once and
-run all checks in that directory. Check each command separately.
+1. [IntegerSpec](../IntegerSpec.lean) contains all statements and definitions and
+   imports only Mathlib. The twelve statement holes specify the goals.
+   The [solution](../IntegerResult.lean) imports no statement files.
+2. [Metadata](../formalization.yaml) maps each target to the manuscript and
+   describes the analytic inputs, earlier work, AI contributions and limitations.
+3. [Comparison configuration](../comparator.json) lists the targets and permitted
+   axioms: propext, Classical.choice and Quot.sound. The two deliberately
+   incorrect configurations are negative controls, never submission targets.
+
+## Reproducing the comparison
+
+Use an isolated Linux environment with Lean 4.35.0, Git, bubblewrap,
+working user namespaces and the [pinned dependencies](../lake-manifest.json).
+Prepare the public dependencies before bringing in the project. Run
+from a clean project directory, with no supplied project build products
+or exports. From the repository root enter `lean/` once.
 
 ```sh
 cd lean
@@ -20,41 +31,54 @@ sha256sum -c SOURCES.sha256
 lake comparator --config comparator.json --paranoid
 ```
 
-All 151 listed inputs must match. The [12 targets](../comparator.json) cover
-three upper-bound statements and nine conditional implications.
-The whitelist is `propext`, `Classical.choice`, `Quot.sound`.
-A successful comparison requires exit 0 and six kernel acceptances.
-These are checks of the stated targets, not peer review or a proof
-of the analytic hypotheses. See [the final implications](../IntegerConclusion.lean).
-
-## Negative controls
-
-Run these separately, expecting **exit 1** for each. Never disable the sandbox.
+All 150 files in the [manifest](../SOURCES.sha256) must match. Require exit 0,
+statement and axiom checks, and all six kernel acceptances. Run each
+negative control separately and expect **exit 1 for the stated reason**:
 
 ```sh
 lake comparator --config MinusSign.json
 lake comparator --config MinusPower.json
 ```
 
-- [MinusSign](badSign.log) changes the second factor to p−a. The body of
+- MinusSign substitutes p−a for the second factor p+a. The body of
   `Korselt.Almost.modulus` must be rejected.
-- [MinusPower](badPower.log) changes +ε to −ε in the upper bound.
-  The type of `Korselt.Almost.sharp_upper` must be rejected.
+- MinusPower changes +ε to −ε in the upper bound. The type of
+  `Korselt.Almost.sharp_upper` must be rejected.
 
-A timeout or dependency error does not count. The three challenges have
-intentional statement holes; the solution [IntegerResult](../IntegerResult.lean)
-does not import any challenge. The reference declarations mirror the solution
-signatures; this is not an independent mathematical transcription.
+A timeout or failure to compile is not a rejection. Never disable the sandbox.
 
-## Separate sanity checks
+After a successful build, run the three [sanity tests](Sanity.lean):
 
-After a successful build, run
-`lake env lean -j1 -DwarningAsError=true Audit/Sanity.lean`.
-The [three extra tests](Sanity.lean) and [their log](Sanity.log) concern
-a full smoothness threshold, non-truncated subtraction and an explicit
-small prime supply. They do not prove the asymptotic inputs.
+```sh
+lake env lean -j1 -DwarningAsError=true Audit/Sanity.lean
+```
 
-The original 151 comparison inputs are unchanged. Documentation, audit
-records, artwork and paper files are not comparison inputs. The hash list
-in the JSON is relative to this Audit directory, except for the project
-source manifest, which is at `lean/SOURCES.sha256` from the repository root.
+These check the natural subtraction when a ≤ Y, three explicit primes in
+a supply and a trivial cutoff for the cube definition. They do not prove
+the two asymptotic hypotheses. The formulation mirrors the solution types:
+the comparison is not an independent mathematical transcription.
+
+## Evidence by version
+
+The [current report](Comparator.json) covers the **module port**. In a fresh
+Debian 13.8 ARM64 VM the [positive run](positive2.log) finished in 504 seconds
+with all twelve targets and six kernel acceptances. The [sign](badSign.log)
+and [exponent](badPower.log) controls failed as intended. The [sanity
+check](sanity.log) succeeded. The VM used Lean 4.35.0, Git 2.56.1 and
+bubblewrap 0.12.0. Only pinned public dependencies were prepared before
+disconnecting the guest. The solution was rebuilt without project artifacts.
+
+An earlier comparison failed at `Densita.Good`: elaborating the numeral
+2 in a single statement file reused a different auxiliary proof from the one
+in the modular solution. The two definitions affected, `Good` and `Eligible`,
+now cast the natural 2 to the reals explicitly in both files. The previous
+and current expressions were checked separately by reflexivity. No target,
+whitelist or comparator rule was removed or relaxed. A separate local macOS
+export of that first attempt timed out; it is not evidence for the result.
+The Linux checks are not a Palomar preflight or a registration decision.
+
+The [earlier report](previous/Comparator.json) and its logs refer to the **original**
+0.11 layout (151 inputs), not this module port. They remain historical
+evidence. The associated checksums refer to the original versions of the
+source manifest and the test file. The paper and the submitted TeX file
+have not been changed to describe a later layout.

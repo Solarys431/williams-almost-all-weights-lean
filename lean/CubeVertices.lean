@@ -1,6 +1,10 @@
-import ShiftMean
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Fintype.Prod
+module
+
+public import ShiftMean
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

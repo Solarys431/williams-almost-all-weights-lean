@@ -3,7 +3,11 @@ Strato 0 della formalizzazione (18 dicembre 2026, Claude Fable 5.2, con Astra).
 Definizioni e lemmi elementari sulla condizione di Korselt generalizzata `p - a ∣ n - b`.
 Nessuna ipotesi analitica. Divisibilità in `ℤ`: `0 ∣ x` vale solo per `x = 0`.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 set_option autoImplicit false
 

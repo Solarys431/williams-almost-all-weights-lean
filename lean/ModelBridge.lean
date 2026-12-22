@@ -1,4 +1,8 @@
-import ErrorModel
+module
+
+public import ErrorModel
+
+@[expose] public section
 
 noncomputable section
 namespace Korselt.Almost

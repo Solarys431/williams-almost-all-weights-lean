@@ -1,4 +1,8 @@
-import DirectFibres
+module
+
+public import DirectFibres
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost.Densita
 open Finset Filter Real Korselt.Almost

@@ -1,4 +1,8 @@
-import CubeLift
+module
+
+public import CubeLift
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

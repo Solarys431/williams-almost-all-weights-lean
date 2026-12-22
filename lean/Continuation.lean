@@ -1,5 +1,9 @@
-import Partial
-import LineTwo
+module
+
+public import Partial
+public import LineTwo
+
+@[expose] public section
 
 /-! Continuation of the partial-sum integral via the Mellin transform.
 Uses neither GRH nor primitive characters. -/

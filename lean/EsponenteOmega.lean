@@ -1,6 +1,10 @@
-import SommaInversiPrimi
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import SommaInversiPrimi
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Analysis.Complex.ExponentialBounds
+
+@[expose] public section
 
 set_option autoImplicit false
 

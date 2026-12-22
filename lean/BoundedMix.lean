@@ -1,6 +1,10 @@
-import EnoughGap
-import AfterClassLaw
-import StimeMixing
+module
+
+public import EnoughGap
+public import AfterClassLaw
+public import StimeMixing
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset Filter Real
 open scoped Classical

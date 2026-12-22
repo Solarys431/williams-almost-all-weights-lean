@@ -1,4 +1,8 @@
-import EsponenteOmega
+module
+
+public import EsponenteOmega
+
+@[expose] public section
 
 set_option autoImplicit false
 

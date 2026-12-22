@@ -1,4 +1,8 @@
-import PrunedSupply
+module
+
+public import PrunedSupply
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost.Densita
 open Finset Filter Real Korselt.Almost

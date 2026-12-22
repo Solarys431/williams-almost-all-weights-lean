@@ -1,4 +1,8 @@
-import FibreCounting
+module
+
+public import FibreCounting
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset Filter Real
 noncomputable section

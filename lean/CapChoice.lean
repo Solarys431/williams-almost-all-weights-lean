@@ -1,4 +1,8 @@
-import MakeMix
+module
+
+public import MakeMix
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

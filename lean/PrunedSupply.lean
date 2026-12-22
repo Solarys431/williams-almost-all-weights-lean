@@ -1,5 +1,9 @@
-import ExactTransfer
-import AltezzaCertificato
+module
+
+public import ExactTransfer
+public import AltezzaCertificato
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real Korselt.Selection

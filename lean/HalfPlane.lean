@@ -1,4 +1,8 @@
-import Korselt.Ipotesi
+module
+
+public import Korselt.Ipotesi
+
+@[expose] public section
 
 /-! GRH is an argument, not an axiom. We need nonvanishing both in
 the open critical strip and on its right boundary and beyond. -/

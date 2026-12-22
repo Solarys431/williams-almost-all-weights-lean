@@ -1,4 +1,8 @@
-import GeneratedLoss
+module
+
+public import GeneratedLoss
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Sottogruppi Finset Real

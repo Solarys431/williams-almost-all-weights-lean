@@ -1,6 +1,10 @@
-import Perron
-import Rectangle
-import Korselt.MaggioranteVerticale
+module
+
+public import Perron
+public import Rectangle
+public import Korselt.MaggioranteVerticale
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

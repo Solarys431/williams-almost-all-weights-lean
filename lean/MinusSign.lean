@@ -1,7 +1,36 @@
-import SpecDirichlet
-import SpecSupply
-/- Frozen comparator interface. The placeholders designate the goals only.
-   This file is not an import of the solution. -/
+module
+
+public import Mathlib
+
+@[expose] public section
+
+/- Negative control only: flip the sign in the product modulus. -/
+
+set_option autoImplicit false
+noncomputable section
+namespace Korselt.Ipotesi
+
+def GRH : Prop :=
+  ∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ),
+    0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+
+end Korselt.Ipotesi
+end
+
+set_option autoImplicit false
+noncomputable section
+namespace Korselt.Almost
+open Finset
+open scoped Classical
+def supply (Y a : ℕ) (z : ℝ) :=
+  ((Ioc (2*Y) (3*Y)).filter Nat.Prime).filter fun p =>
+    ∀ q ∈ ((p-a)*(p+a)).primeFactors, (q:ℝ) ≤ z
+
+def Eligible (Y a : ℕ) (z m : ℝ) : Prop :=
+  m / ((2 : ℕ) : ℝ) ≤ ((supply Y a z).card:ℝ)*Real.log (3*Y:ℕ)
+end Korselt.Almost
+end
+
 set_option autoImplicit false
 noncomputable section
 open Finset Filter
@@ -39,7 +68,6 @@ def cubeMean (F : G → ℝ) :=
   av (fun t => av (fun u => av (fun v =>
     av (fun m => delta (delta (delta F t) u) v m))))
 
-
 end
 
 def modulus (p a : ℕ) : ℤ := ((p : ℤ) - a) * ((p : ℤ) - a)
@@ -70,7 +98,7 @@ def exactHigh (τ : ℝ) (Y : ℕ) := ⌊(1+1/log Y) * (Y:ℝ)^τ⌋₊
 namespace Densita
 
 def Good (η : ℝ) (a : ℕ) : Prop :=
-  ∃ V : Finset ℕ, (2 : ℝ) ^ ⌊(a : ℝ) ^ η⌋₊ < V.card ∧
+  ∃ V : Finset ℕ, ((2 : ℕ) : ℝ) ^ ⌊(a : ℝ) ^ η⌋₊ < V.card ∧
     ∀ n ∈ V, Strong a n ∧ (a : ℝ) ^ η ≤ n.primeFactors.card
 
 def good (η : ℝ) (N : ℕ) : Finset ℕ := (Icc 1 N).filter (fun a => Good η a)
@@ -182,11 +210,9 @@ def corners {α : Type} (x a b c d e f g : α) : V → α
   | (false,true,true) => f
   | (true,true,true) => g
 
-
 def points {G : Type} [AddCommGroup G] (p : Quad G) : V → G :=
   let (t,u,v,x) := p
   corners x (x+t) (x+u) (x+v) (x+u+t) (x+v+t) (x+v+u) (x+v+u+t)
-
 
 def inside (l n : ℕ) (p : Quad ℤ) := ∀ j, (l:ℤ) < points p j ∧ points p j ≤ n
 
@@ -194,19 +220,15 @@ def window (l n : ℕ) : Finset (Quad ℤ) :=
   let B := Icc (-(n:ℤ)) (n:ℤ)
   (B ×ˢ B ×ˢ B ×ˢ B).filter (inside l n)
 
-
 def raw (l n : ℕ) (f : ℕ → ℝ) :=
   ∑ p ∈ window l n, ∏ i, f (points p i).toNat
-
 
 def mixed (l n : ℕ) (f : ℕ → ℝ) (s : Finset V) :=
   ∑ p ∈ window l n, ∏ i ∈ s, f (points p i).toNat
 
-
 def InitialU3 (w : ℕ → ℕ → ℝ) : Prop :=
   ∀ t : ℝ, 0 < t → ∃ W : ℕ, ∀ᶠ n : ℕ in atTop,
     raw 0 n (diffWeight (w W)) ≤ t^8 * (window 0 n).card
-
 
 def FriableForms (z : ℕ → ℝ) (r : ℝ) : Prop :=
   ∀ s : Finset V, s.Nonempty → ∀ e : ℝ, 0 < e → ∀ᶠ Y : ℕ in atTop,

@@ -1,4 +1,8 @@
-import LocalMoments
+module
+
+public import LocalMoments
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

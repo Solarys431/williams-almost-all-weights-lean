@@ -16,11 +16,14 @@
 
 <p align="center">
   <a href="lean/">Lean project</a> &nbsp;·&nbsp;
-  <a href="lean/IntegerSpec.lean#L215">Statements</a> &nbsp;·&nbsp;
-  <a href="lean/IntegerConclusion.lean#L13">Proofs</a> &nbsp;·&nbsp;
+  <a href="lean/IntegerSpec.lean#L264">Statements</a> &nbsp;·&nbsp;
+  <a href="lean/IntegerConclusion.lean#L17">Proofs</a> &nbsp;·&nbsp;
   <a href="lean/Audit/README.md">Reproduce the checks</a> &nbsp;·&nbsp;
+  <a href="lean/formalization.yaml">Formalization metadata</a> &nbsp;·&nbsp;
   <a href="lean/Audit/Comparator.json">Linux report</a>
 </p>
+
+*Each PDF has 12 pages. If the preview stops at page 5, use Download raw file.*
 
 **How often can a composite number meet two divisibility conditions at once?**
 For a positive integer $a$, a squarefree composite $n$ different from $a$ is an
@@ -32,8 +35,9 @@ $$
 
 > **Preprint 0.11 · 22 December 2026 · Partial formalization**<br>
 > The paper assumes GRH for Dirichlet $L$-functions. Lean verifies the lower
-> bound with additional analytic inputs. The Linux Comparator accepted all
-> twelve submitted statements, **not** a deduction of the lower bound from GRH alone.
+> bound with additional analytic inputs. All twelve statements of this
+> module port passed the Linux Comparator. This is not a proof of the lower
+> bound from GRH alone or an official registry decision.
 
 ## What is counted
 
@@ -56,23 +60,30 @@ or of infinitely many examples for any prescribed weight.
 
 ## What Lean verifies
 
+The [statement file](lean/IntegerSpec.lean) imports only Mathlib. It includes the
+two auxiliary files described in Section 7 of the paper, now inlined.
+See the [map of all twelve results](lean/formalization.yaml) for hypotheses,
+sources and scope. The three unconditional bounds are distinct from the
+nine conditional implications. The main count assumes Dirichlet GRH, the
+initial-interval cube bound and the simultaneous friability estimates.
+
 | Question | Entry point | Inputs |
 |:--|:--|:--|
-| How many integers can have at least the required number of prime factors? | [sharp_upper](lean/SharpWindow.lean#L14) | No analytic hypothesis |
-| Can one get a prime supply outside a negligible set of shifts? | [integer_supply](lean/IntegerConclusion.lean#L13) | Two analytic estimates |
-| Do qualifying weights have natural density one? | [integer_density](lean/IntegerConclusion.lean#L46) | The same two estimates and Dirichlet GRH |
-| Can one count disjoint families below a common height? | [integer_count](lean/IntegerConclusion.lean#L51) | The same two estimates and Dirichlet GRH |
+| How many integers can have at least the required number of prime factors? | [sharp_upper](lean/SharpWindow.lean#L18) | No analytic hypothesis |
+| Can one get a prime supply outside a negligible set of shifts? | [integer_supply](lean/IntegerConclusion.lean#L17) | Two analytic estimates |
+| Do qualifying weights have natural density one? | [integer_density](lean/IntegerConclusion.lean#L50) | The same two estimates and Dirichlet GRH |
+| Can one count disjoint families below a common height? | [integer_count](lean/IntegerConclusion.lean#L55) | The same two estimates and Dirichlet GRH |
 
-Read the two estimates directly: [InitialU3](lean/InitialCompare.lean#L14)
-controls the von Mangoldt weight on initial intervals; [FriableForms](lean/FriablePass.lean#L14)
+Read the two estimates directly: [InitialU3](lean/InitialCompare.lean#L18)
+controls the von Mangoldt weight on initial intervals; [FriableForms](lean/FriablePass.lean#L18)
 concerns simultaneous smoothness on systems of integer linear forms.
 Section 2 derives the inputs from the literature, including
 [Tao and Teräväinen](https://doi.org/10.4171/JEMS/1404) and
 [Lachand](https://doi.org/10.4064/aa8153-9-2017).
 The code does not prove those estimates or import a proof of
-[Dirichlet GRH](lean/Korselt/Ipotesi.lean#L19).
-See [Strong](lean/StrongProducts.lean#L11), [Capped](lean/CountProducts.lean#L10)
-and [Good](lean/DensitaWilliams.lean#L33) for the conditions inside the conclusions.
+[Dirichlet GRH](lean/Korselt/Ipotesi.lean#L23).
+See [Strong](lean/StrongProducts.lean#L15), [Capped](lean/CountProducts.lean#L14)
+and [Good](lean/DensitaWilliams.lean#L37) for the conditions inside the conclusions.
 Section 7 explains the scope and the alternative sufficient hypotheses.
 
 ## Context and attribution

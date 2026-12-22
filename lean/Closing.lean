@@ -1,4 +1,8 @@
-import Progressions
+module
+
+public import Progressions
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

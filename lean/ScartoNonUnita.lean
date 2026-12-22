@@ -1,4 +1,8 @@
-import StrongProducts
+module
+
+public import StrongProducts
+
+@[expose] public section
 
 set_option autoImplicit false
 

@@ -1,5 +1,9 @@
-import Closing
-import ClassCount
+module
+
+public import Closing
+public import ClassCount
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

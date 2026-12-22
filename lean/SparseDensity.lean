@@ -1,4 +1,8 @@
-import RichTransfer
+module
+
+public import RichTransfer
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost.Densita
 open Finset Filter Real Korselt.Almost

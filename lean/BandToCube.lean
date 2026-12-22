@@ -1,5 +1,9 @@
-import PrimeRemainder
-import ShiftMean
+module
+
+public import PrimeRemainder
+public import ShiftMean
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

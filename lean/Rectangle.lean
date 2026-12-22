@@ -1,4 +1,8 @@
-import LogBox
+module
+
+public import LogBox
+
+@[expose] public section
 set_option autoImplicit false
 noncomputable section
 namespace Korselt.Analytic

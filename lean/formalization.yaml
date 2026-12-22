@@ -1,0 +1,199 @@
+version: "v0.4"
+project:
+  name: "Counting Williams numbers for almost all weights: conditional reductions and an unconditional upper bound"
+  description: >-
+    A squarefree composite n distinct from a positive weight a is a Williams
+    number of that weight if p−a divides n−a and p+a divides n+a for each
+    prime factor p. We formalize an unconditional upper bound on the number
+    of integers with many distinct prime factors and conditional reductions
+    for the matching lower exponent, a prime supply estimate and density one.
+    For fixed 0 < τ < 1 let Y be the floor of (τ log X / log log X)^(1/τ).
+    Assuming Dirichlet GRH and two explicit estimates on integer cubes,
+    disjoint families of size X^(1−τ+o(1)) below X exist for all but o(Y)
+    weights up to Y. The prime factor count is odd and lies within
+    Y^τ / log Y of 1 + Y^τ. Sharpness requires a lower cutoff on this count.
+    The two estimates are hypotheses, not proved in this project. The prime
+    supply implication uses both estimates without GRH. Other implications
+    start from cyclic cube estimates or explicit prime counts. The density
+    result does not settle any particular weight, including one.
+  authors: ["Daniele Cappello"]
+  responsible_maintainers: ["Daniele Cappello"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11N25", "11N37", "11A51"]
+sources:
+  - title: "Counting Williams numbers for almost all weights"
+    type: "paper"
+    authors: ["Daniele Cappello"]
+    relationship: "formalizes"
+    location: "https://hexagonmath.org/2612.06002v1"
+    note: >-
+      Preprint 0.11, 22 December 2026. Sections 1, 2, 6 and 7; English
+      source in paper/williams.tex. Human credit is for direction and
+      coordination. The deposit describes the contribution as primarily
+      AI-generated. The Lean reductions retain the analytic inputs in Section 7.
+  - title: "Infinitely many Williams numbers"
+    type: "paper"
+    authors: ["J. M. Shunia"]
+    relationship: "adapts"
+    location: "https://hexagonmath.org/2612.04961v2"
+    note: >-
+      Sections 4 and 11 motivate the character pruning and auxiliary prime.
+      We track parity separately and vary the weight. No reliance on the
+      reported existence theorem at weight one.
+  - title: "Williams numbers"
+    type: "paper"
+    authors: ["O. Echi"]
+    relationship: "background"
+    location: "https://mathreports.ca/article/williams-numbers/"
+    note: "Weighted divisibility conditions and the question for fixed weights."
+  - title: "Korselt numbers and sets"
+    type: "paper"
+    authors: ["K. Bouallègue", "O. Echi", "R. G. E. Pinch"]
+    id: "10.1142/S1793042110002922"
+    relationship: "background"
+    note: "Definitions and Conjecture 2.7(2); no separate conjecture target here."
+  - title: "Quantitative bounds for Gowers uniformity of the Möbius and von Mangoldt functions"
+    type: "paper"
+    authors: ["T. Tao", "J. Teräväinen"]
+    id: "10.4171/JEMS/1404"
+    relationship: "background"
+    note: "Definition 1.1 and Theorem 1.4 motivate InitialU3 in the preprint; no formal derivation is supplied."
+  - title: "On the representation of friable integers by linear forms"
+    type: "paper"
+    authors: ["A. Lachand"]
+    id: "10.4064/aa8153-9-2017"
+    relationship: "background"
+    note: "Theorem 1.1 motivates FriableForms, including a volume-to-lattice comparison made on paper only."
+  - title: "Multiplicative Number Theory I: Classical Theory"
+    type: "book"
+    authors: ["H. L. Montgomery", "R. C. Vaughan"]
+    relationship: "background"
+    location: "Cambridge University Press, Chapter 13, Theorem 13.7"
+    note: "Character bounds in the paper. The formal route proves weighted bounds assuming Dirichlet GRH."
+related_formalizations:
+  - id: "urn:sha256:2d62511f17de7f11b79665e26f6a86378858b248e5f6c5ff69d8cf0bb1f9dd71"
+    relationship: "builds-on"
+    note: >-
+      SHA-256 of the original 0.11 source manifest, before migration. This
+      port uses the Lean module system and combines the statement files.
+      Earlier internal work on a positive lower density of weights is
+      different from the density-one statement here.
+status:
+  scope: >-
+    Twelve statements: three unconditional upper bounds and nine implications
+    with explicit hypotheses. The challenge contains twelve intentional
+    theorem holes. Neither challenge nor negative controls are imported
+    by the solution. No claim to a proof from GRH alone.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex", "Anthropic Claude"]
+      framework: "UNICO/NOUS"
+      tool_setup: >-
+        AI systems developed mathematical arguments, examined them critically,
+        wrote Lean proofs and drafted the manuscript. Research session labels
+        included Astra 6.3 and Opus 5.5; these are not verified model identifiers.
+        Codex prepared the module migration and submission materials.
+  notes: >-
+    Daniele Cappello conceived and directed the UNICO/NOUS research framework
+    and coordinated this project. The manuscript was primarily AI-generated.
+    He does not claim to have personally studied or verified the proof.
+    No private prompts or correspondence are included.
+review:
+  status: "self-assessed"
+  notes: >-
+    Internal checks included AI review of the manuscript and selected definitions.
+    A fresh sandboxed Lake Comparator run on this module port accepted all
+    twelve statements with six kernels on Linux ARM64. See Audit/positive2.log
+    and SOURCES.sha256. This is not an official registry preflight, independent
+    human peer review or endorsement.
+fidelity:
+  divergences: >-
+    The paper assumes Dirichlet GRH and uses published analytic results;
+    Lean proves implications, not the two required analytic estimates.
+    GRH quantifies over all Dirichlet characters with nonzero natural
+    modulus and zeros in the open critical strip. It is an assumption,
+    not an imported proof. The integer route uses InitialU3 for the periodic
+    prime model and FriableForms for every nonempty subset of the eight
+    vertices, at level (6Y)^θ with the same 0 < ρ ≤ 1. The preprint uses
+    the Dickman value at 1/θ. Alternative inputs below are not consequences
+    of GRH claimed by this development. The positive tests in Audit/Sanity
+    do not establish the needed asymptotic hypotheses. The cube test at
+    level 4Y does not certify a sub-square-root level. In supply, the natural
+    subtraction is used only for a ≤ Y and p > 2Y. Divisibility in Strong
+    is in the integers. Counts are for integer X and natural logarithms;
+    exponents and the exceptional proportion have fixed positive tolerances.
+    Different selected families are disjoint, not necessarily the sets of
+    all witnesses. No novelty or priority claim. No new axioms: the permitted
+    logical axioms are propext, Classical.choice and Quot.sound. Apache-2.0
+    is for the formalization; the separate manuscripts in paper/ are CC BY-NC 4.0.
+    Section 7 describes the pre-port layout: its two helper files are now
+    inlined in IntegerSpec. The formal statements mirror the solution types,
+    not an independent transcription.
+alignment:
+  statements:
+    - source: "Section 6, factorial moment"
+      lean: "Omega22.conteggio_omega"
+      module: "IntegerResult"
+      status: "proved"
+      note: "For all X and k, k! times the count with at least k distinct prime factors is at most X times the kth power of the sum of reciprocals of primes up to X."
+    - source: "Section 6, upper exponent"
+      lean: "Omega22.esponente_omega"
+      module: "IntegerResult"
+      status: "proved"
+      note: "For any τ, ε > 0, eventually uniformly in k ≥ τ log X / log log X the count is at most X^(1−τ+ε)."
+    - source: "Theorem 1, converse"
+      lean: "Korselt.Almost.sharp_upper"
+      module: "IntegerResult"
+      status: "proved"
+      note: "Same exponent for the floor of (1−1/log Y) Y^τ at the rounded weight scale; no Williams conditions or GRH needed."
+    - source: "Section 7, near-full fibres"
+      lean: "Korselt.Almost.count_near"
+      module: "IntegerResult"
+      status: "proved"
+      note: "Counting conclusion below under GRH if for every fixed α in (0,1) almost every shift has at least Y^α suitable primes."
+    - source: "Section 7, sparse density"
+      lean: "Korselt.Almost.density_999"
+      module: "IntegerResult"
+      status: "proved"
+      note: "Density conclusion below under GRH if almost all shifts have at least Y^(999/1000) primes at θ = 12/25."
+    - source: "Section 7, counting from fibres"
+      lean: "Korselt.Almost.count_from_fibres"
+      module: "IntegerResult"
+      status: "proved"
+      note: "Counting conclusion below under GRH if, for some c > 0, all but o(Y) shifts have at least cY/(2 log(3Y)) suitable primes."
+    - source: "Section 7, density from fibres"
+      lean: "Korselt.Almost.density_from_fibres"
+      module: "IntegerResult"
+      status: "proved"
+      note: "Density conclusion under GRH and the same positive supply hypothesis, for 0 < θ < 1/2."
+    - source: "Section 7, cyclic cubes"
+      lean: "Korselt.Almost.cube_density"
+      module: "IntegerResult"
+      status: "proved"
+      note: "Density conclusion from GRH, UniformCube for the periodic model and SmoothOdd at the same level with 0 < ρ ≤ 1."
+    - source: "Section 7, cyclic cubes"
+      lean: "Korselt.Almost.cube_count"
+      module: "IntegerResult"
+      status: "proved"
+      note: "Counting conclusion from GRH and the same two cyclic estimates. The smoothness estimate uses an odd modulus."
+    - source: "Section 2, integer cube reduction"
+      lean: "Korselt.Almost.Window.integer_supply"
+      module: "IntegerResult"
+      status: "proved"
+      note: "InitialU3 and FriableForms with 0 < ρ ≤ 1 give AlmostSupply with c = ρ²/2. No GRH needed for this implication."
+    - source: "Corollary 2, conditional form"
+      lean: "Korselt.Almost.Window.integer_density"
+      module: "IntegerResult"
+      status: "proved"
+      note: "For 0 < θ < 1/2, GRH and both integer estimates give natural density one of weights admitting more than 2^floor(a^η) strong witnesses with at least a^η distinct prime factors each, η = 247/250."
+    - source: "Theorem 1, conditional form"
+      lean: "Korselt.Almost.Window.integer_count"
+      module: "IntegerResult"
+      status: "proved"
+      note: "GRH and both integer estimates. Fix 0 < θ < min(τ,1/2), 0 < η < 1−τ and ε > 0. Eventually at most εY weights in [1,Y] are excluded. Each remaining family has between X^(1−τ−η) and X^(1−τ+η) strong witnesses in [X^(1−η),X], within the stated factor window. All factors are in (2Y,3Y] apart from one common prime above 3Y per family. Strong means squarefree composite, coprime to a, odd distinct prime count, p > a and p²−a² dividing n−p at every prime factor."

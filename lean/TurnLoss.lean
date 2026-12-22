@@ -1,4 +1,8 @@
-import ChoosePruned
+module
+
+public import ChoosePruned
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Sottogruppi Finset Real

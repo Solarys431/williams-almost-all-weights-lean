@@ -1,4 +1,8 @@
-import BoundedMix
+module
+
+public import BoundedMix
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

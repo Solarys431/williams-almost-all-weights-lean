@@ -1,4 +1,8 @@
-import ShiftMean
+module
+
+public import ShiftMean
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

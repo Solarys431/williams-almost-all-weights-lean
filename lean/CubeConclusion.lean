@@ -1,5 +1,9 @@
-import OddCube
-import FibreCounting
+module
+
+public import OddCube
+public import FibreCounting
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

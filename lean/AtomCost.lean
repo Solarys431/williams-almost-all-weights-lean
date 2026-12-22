@@ -1,4 +1,8 @@
-import EntropyScale
+module
+
+public import EntropyScale
+
+@[expose] public section
 open Real Filter
 namespace Korselt.Almost
 set_option autoImplicit false

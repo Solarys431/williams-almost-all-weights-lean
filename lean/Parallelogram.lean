@@ -1,4 +1,8 @@
-import ShiftBox
+module
+
+public import ShiftBox
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

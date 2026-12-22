@@ -1,4 +1,8 @@
-import StrongProducts
+module
+
+public import StrongProducts
+
+@[expose] public section
 
 /-! Counting finite families, keeping the height, the factor count and
 the separation between different weights. -/

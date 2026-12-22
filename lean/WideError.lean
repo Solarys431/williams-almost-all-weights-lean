@@ -1,5 +1,9 @@
-import WidePrune
-import UnitMix
+module
+
+public import WidePrune
+public import UnitMix
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

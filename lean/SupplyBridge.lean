@@ -1,5 +1,9 @@
-import Threshold999
-import DirectFibres
+module
+
+public import Threshold999
+public import DirectFibres
+
+@[expose] public section
 
 noncomputable section
 namespace Korselt.Almost

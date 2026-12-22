@@ -1,4 +1,8 @@
-import LowerHeight
+module
+
+public import LowerHeight
+
+@[expose] public section
 
 /- The hypotheses are local geometric and spectral inequalities.
 No success probability or cardinality of a successful family is an input. -/

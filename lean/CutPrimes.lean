@@ -1,7 +1,11 @@
-import HypD
-import Korselt.PotenzeProprie
-import Korselt.PrimiDiadici
-import ClassCount
+module
+
+public import HypD
+public import Korselt.PotenzeProprie
+public import Korselt.PrimiDiadici
+public import ClassCount
+
+@[expose] public section
 
 /- Adapted from the earlier ClasseArbitraria; no use of a proof of GRH. -/
 set_option autoImplicit false

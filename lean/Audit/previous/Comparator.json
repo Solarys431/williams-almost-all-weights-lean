@@ -1,0 +1,54 @@
+{
+  "version": "0.11",
+  "utc": "2026-12-22",
+  "platform": "Debian 13.8 aarch64",
+  "command": "lake comparator --config comparator.json --paranoid",
+  "positive_exit": 0,
+  "clean": true,
+  "targets": [
+    "Omega22.conteggio_omega",
+    "Omega22.esponente_omega",
+    "Korselt.Almost.sharp_upper",
+    "Korselt.Almost.count_near",
+    "Korselt.Almost.density_999",
+    "Korselt.Almost.count_from_fibres",
+    "Korselt.Almost.density_from_fibres",
+    "Korselt.Almost.cube_density",
+    "Korselt.Almost.cube_count",
+    "Korselt.Almost.Window.integer_supply",
+    "Korselt.Almost.Window.integer_density",
+    "Korselt.Almost.Window.integer_count"
+  ],
+  "kernels": [
+    "Lean paranoid kernel accepts the solution",
+    "lean4lean kernel accepts the solution",
+    "nanoda kernel accepts the solution",
+    "con-leche kernel accepts the solution",
+    "con-ron kernel accepts the solution",
+    "Lean default kernel accepts the solution"
+  ],
+  "source_manifest": "2d62511f17de7f11b79665e26f6a86378858b248e5f6c5ff69d8cf0bb1f9dd71  SOURCES.sha256",
+  "negative": {
+    "MinusPower": {
+      "exit": 1,
+      "rejection": [
+        "error: Challenge and solution theorem statement do not match: 'Korselt.Almost.sharp_upper'"
+      ]
+    },
+    "MinusSign": {
+      "exit": 1,
+      "rejection": [
+        "error: Const does not match between challenge and target 'Korselt.Almost.modulus'"
+      ]
+    }
+  },
+  "sha256": [
+    "ecbf02bf77ee7760c47bc0c2f694fc9863485da0ff08e8443b15e23acf8b3751  linux11.log",
+    "2f7c776cf89302b47c01a7fa70e1aeba72799e195722106dd020b1cff12af243  badSign.log",
+    "f4d230dec0d423406a5aabef9070c281beee1441cfc412549114683c3a33968e  badPower.log",
+    "3bf12664554afb8b71ff56e5f36e4785c4b5086ee490fee03d0cb4dfba6797f2  Sanity.lean"
+  ],
+  "interval_seconds": 713,
+  "network": "external interface down before transfer; no IPv4 or IPv6 main routes, no TCP listener or shared directory",
+  "temporary_guest_removed": true
+}

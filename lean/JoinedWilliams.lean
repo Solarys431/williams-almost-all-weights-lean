@@ -1,4 +1,8 @@
-import InnerDensity
+module
+
+public import InnerDensity
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

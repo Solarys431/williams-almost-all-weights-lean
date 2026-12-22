@@ -1,4 +1,8 @@
-import FiniteLCM
+module
+
+public import FiniteLCM
+
+@[expose] public section
 open Finset
 namespace Korselt.Almost
 set_option autoImplicit false

@@ -1,4 +1,8 @@
-import ChooseAux
+module
+
+public import ChooseAux
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

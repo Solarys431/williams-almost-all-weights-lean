@@ -1,4 +1,8 @@
-import TurnLoss
+module
+
+public import TurnLoss
+
+@[expose] public section
 open Finset
 noncomputable section
 namespace Korselt.Almost

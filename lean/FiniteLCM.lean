@@ -1,6 +1,10 @@
-import StrongProducts
-import Mathlib.Data.Nat.ChineseRemainder
-import Mathlib.Data.Nat.Factorization.LCM
+module
+
+public import StrongProducts
+public import Mathlib.Data.Nat.ChineseRemainder
+public import Mathlib.Data.Nat.Factorization.LCM
+
+@[expose] public section
 
 /- Finite LCM lemmas from our earlier ValutazioniEsatte and IngressoAritmetico. -/
 namespace Korselt.Almost

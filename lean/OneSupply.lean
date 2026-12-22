@@ -1,5 +1,9 @@
-import OneVariable
-import DirectFibres
+module
+
+public import OneVariable
+public import DirectFibres
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

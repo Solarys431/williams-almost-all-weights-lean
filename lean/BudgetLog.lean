@@ -1,5 +1,9 @@
-import PrunedSupply
-import SparseTails
+module
+
+public import PrunedSupply
+public import SparseTails
+
+@[expose] public section
 
 namespace Korselt.Almost
 open Finset Filter Real Korselt.Selection

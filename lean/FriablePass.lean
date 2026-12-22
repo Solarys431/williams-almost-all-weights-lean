@@ -1,5 +1,9 @@
-import CenteredExpansion
-import OddCube
+module
+
+public import CenteredExpansion
+public import OddCube
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

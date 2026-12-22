@@ -1,4 +1,8 @@
-import Weighted
+module
+
+public import Weighted
+
+@[expose] public section
 
 /-! Generating functions, two-sided exponential tails, and a counting theorem
 for Bernoulli subsets in a finite abelian group. -/

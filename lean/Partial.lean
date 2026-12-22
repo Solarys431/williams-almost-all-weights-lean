@@ -1,4 +1,8 @@
-import HalfPlane
+module
+
+public import HalfPlane
+
+@[expose] public section
 set_option autoImplicit false
 noncomputable section
 namespace Korselt.Analytic

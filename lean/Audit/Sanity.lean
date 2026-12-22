@@ -1,4 +1,8 @@
-import IntegerConclusion
+module
+
+public import IntegerConclusion
+
+@[expose] public section
 
 noncomputable section
 namespace Korselt.Almost.Window

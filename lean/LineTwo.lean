@@ -1,4 +1,8 @@
-import Disk
+module
+
+public import Disk
+
+@[expose] public section
 
 /-! Elementary lower bound, uniform on the whole vertical line Re(s)=2.
 The first coefficient is one and the tail is bounded by a telescoping sum. -/

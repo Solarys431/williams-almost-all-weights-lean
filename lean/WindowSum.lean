@@ -1,6 +1,10 @@
-import NoWrap
-import Mathlib.Data.Int.Interval
-import Mathlib.Data.Finset.Prod
+module
+
+public import NoWrap
+public import Mathlib.Data.Int.Interval
+public import Mathlib.Data.Finset.Prod
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

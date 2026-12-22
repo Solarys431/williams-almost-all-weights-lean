@@ -1,4 +1,8 @@
-import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+module
+
+public import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+
+@[expose] public section
 open Finset
 namespace Korselt.Almost
 set_option autoImplicit false

@@ -1,5 +1,9 @@
-import ExtendCharacters
-import PotaturaSottogruppi
+module
+
+public import ExtendCharacters
+public import PotaturaSottogruppi
+
+@[expose] public section
 open Finset Real
 noncomputable section
 namespace Korselt.Almost

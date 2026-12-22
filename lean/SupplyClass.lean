@@ -1,5 +1,9 @@
-import CommonClass
-import Endpoint
+module
+
+public import CommonClass
+public import Endpoint
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset Filter Real
 noncomputable section

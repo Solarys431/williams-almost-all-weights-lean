@@ -1,4 +1,8 @@
-import SignsToPower
+module
+
+public import SignsToPower
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset
 set_option autoImplicit false

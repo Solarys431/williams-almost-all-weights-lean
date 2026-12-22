@@ -1,6 +1,10 @@
-import OmegaConteggio
-import Mathlib.NumberTheory.Chebyshev
-import Mathlib.NumberTheory.Harmonic.Bounds
+module
+
+public import OmegaConteggio
+public import Mathlib.NumberTheory.Chebyshev
+public import Mathlib.NumberTheory.Harmonic.Bounds
+
+@[expose] public section
 
 set_option autoImplicit false
 

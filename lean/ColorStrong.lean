@@ -1,4 +1,8 @@
-import FiniteCRT
+module
+
+public import FiniteCRT
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset
 set_option autoImplicit false

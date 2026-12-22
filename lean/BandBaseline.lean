@@ -1,5 +1,9 @@
-import BandToCube
-import OffsetReplace
+module
+
+public import BandToCube
+public import OffsetReplace
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

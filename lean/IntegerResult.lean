@@ -1,5 +1,9 @@
-import IntegerConclusion
-import SupplyBridge
+module
+
+public import IntegerConclusion
+public import SupplyBridge
+
+@[expose] public section
 
 #print axioms Omega22.conteggio_omega
 #print axioms Omega22.esponente_omega

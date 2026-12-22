@@ -1,6 +1,10 @@
-import InitialCompare
-import FriablePass
-import CubeConclusion
+module
+
+public import InitialCompare
+public import FriablePass
+public import CubeConclusion
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

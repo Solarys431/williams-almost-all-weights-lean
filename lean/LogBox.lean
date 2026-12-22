@@ -1,4 +1,8 @@
-import Strip
+module
+
+public import Strip
+
+@[expose] public section
 
 /-! Mellin inversion for the continuous logarithmic cutoff.
 The endpoint t=1 is included in the proof, with value zero. -/

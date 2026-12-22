@@ -1,4 +1,8 @@
-import Upper
+module
+
+public import Upper
+
+@[expose] public section
 set_option autoImplicit false
 noncomputable section
 namespace Korselt.Analytic

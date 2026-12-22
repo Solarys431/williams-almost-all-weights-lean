@@ -1,5 +1,9 @@
-import Damping
-import CountProducts
+module
+
+public import Damping
+public import CountProducts
+
+@[expose] public section
 set_option autoImplicit false
 noncomputable section
 namespace Korselt.Almost

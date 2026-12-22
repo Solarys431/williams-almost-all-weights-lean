@@ -4,7 +4,11 @@ Strato 2: i primi fra `n` e `2n` in forma quantitativa.
 con una differenza: lì si suppone che in `(n, 2n]` non ci siano primi, qui li si conta.
 Risultato: `(2/5) n ≤ #primi in (n, 2n] · log (2n)` per `n ≥ 10^9`. Nessuna ipotesi analitica.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 set_option autoImplicit false
 

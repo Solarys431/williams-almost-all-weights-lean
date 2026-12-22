@@ -1,5 +1,9 @@
-import AtomCost
-import BudgetLog
+module
+
+public import AtomCost
+public import BudgetLog
+
+@[expose] public section
 
 namespace Korselt.Almost
 open Finset Filter Real Korselt.Selection

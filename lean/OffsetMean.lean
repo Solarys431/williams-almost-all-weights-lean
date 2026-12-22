@@ -1,4 +1,8 @@
-import SmoothCube
+module
+
+public import SmoothCube
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

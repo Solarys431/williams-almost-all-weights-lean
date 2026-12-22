@@ -1,5 +1,9 @@
-import Reservoir
-import EsponenteOmega
+module
+
+public import Reservoir
+public import EsponenteOmega
+
+@[expose] public section
 set_option autoImplicit false
 noncomputable section
 namespace Korselt.Almost

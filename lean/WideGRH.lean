@@ -1,4 +1,8 @@
-import WideError
+module
+
+public import WideError
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

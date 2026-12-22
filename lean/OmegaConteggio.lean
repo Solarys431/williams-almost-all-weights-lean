@@ -1,10 +1,15 @@
-import Mathlib.Data.Nat.PrimeFin
-import Mathlib.Data.Nat.Factorization.Basic
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.CardEmbedding
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Nat.Cast.Order.Field
-import Mathlib.Analysis.SpecialFunctions.Exponential
+module
+
+public import Mathlib.Data.Nat.PrimeFin
+public import Mathlib.Data.Nat.Factorization.Basic
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.CardEmbedding
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.BigOperators.Associated
+public import Mathlib.Data.Nat.Cast.Order.Field
+public import Mathlib.Analysis.SpecialFunctions.Exponential
+
+@[expose] public section
 
 set_option autoImplicit false
 

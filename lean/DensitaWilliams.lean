@@ -1,4 +1,8 @@
-import SpectralWindow
+module
+
+public import SpectralWindow
+
+@[expose] public section
 
 set_option autoImplicit false
 
@@ -31,7 +35,7 @@ open Finset Filter Real Korselt.Almost
 
 /-- Il peso `a` ammette più di `2^⌊a^η⌋` interi `Strong` con almeno `a^η` fattori primi distinti. -/
 def Good (η : ℝ) (a : ℕ) : Prop :=
-  ∃ V : Finset ℕ, (2 : ℝ) ^ ⌊(a : ℝ) ^ η⌋₊ < V.card ∧
+  ∃ V : Finset ℕ, ((2 : ℕ) : ℝ) ^ ⌊(a : ℝ) ^ η⌋₊ < V.card ∧
     ∀ n ∈ V, Strong a n ∧ (a : ℝ) ^ η ≤ n.primeFactors.card
 
 open scoped Classical in

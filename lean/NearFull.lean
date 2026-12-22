@@ -1,4 +1,8 @@
-import SparseDensity
+module
+
+public import SparseDensity
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

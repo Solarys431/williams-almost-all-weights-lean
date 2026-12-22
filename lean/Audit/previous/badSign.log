@@ -1,0 +1,1075 @@
+Resolving dependencies
+Building MinusSign
+⚠ [9047/9050] Replayed SpecDirichlet
+warning: SpecDirichlet.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9048/9050] Replayed SpecSupply
+warning: SpecSupply.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9049/9050] Built MinusSign (5.9s)
+warning: MinusSign.lean:11:8: declaration uses `sorry`
+warning: MinusSign.lean:14:8: declaration uses `sorry`
+warning: MinusSign.lean:62:8: declaration uses `sorry`
+warning: MinusSign.lean:122:8: declaration uses `sorry`
+warning: MinusSign.lean:134:8: declaration uses `sorry`
+warning: MinusSign.lean:138:8: declaration uses `sorry`
+warning: MinusSign.lean:150:8: declaration uses `sorry`
+warning: MinusSign.lean:154:8: declaration uses `sorry`
+warning: MinusSign.lean:158:8: declaration uses `sorry`
+warning: MinusSign.lean:215:8: declaration uses `sorry`
+warning: MinusSign.lean:219:8: declaration uses `sorry`
+warning: MinusSign.lean:223:8: declaration uses `sorry`
+Build completed successfully (9050 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Omega22.conteggio_omega, Omega22.esponente_omega, Korselt.Almost.sharp_upper, Korselt.Almost.count_near, Korselt.Almost.density_999, Korselt.Almost.count_from_fibres, Korselt.Almost.density_from_fibres, Korselt.Almost.cube_density, Korselt.Almost.cube_count, Korselt.Almost.Window.integer_supply, Korselt.Almost.Window.integer_density, Korselt.Almost.Window.integer_count, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from MinusSign
+Building IntegerResult
+⚠ [1032/1183] Replayed Moments
+warning: Moments.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Moments.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Moments.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Moments.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Moments.lean:48:0: 'Korselt.Almost.exceptional_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1058/1183] Replayed MeanCube
+warning: MeanCube.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MeanCube.lean: imports `Mathlib.Algebra.Group.Equiv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MeanCube.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MeanCube.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MeanCube.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [1059/1183] Replayed Cube
+info: Cube.lean:80:0: 'Korselt.Almost.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1060/1183] Replayed ShiftMean
+info: ShiftMean.lean:29:0: 'Korselt.Almost.mean_shift_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1286/1647] Replayed CubeVertices
+warning: CubeVertices.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CubeVertices.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: CubeVertices.lean:51:0: 'Korselt.Almost.Window.raw_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1287/1647] Replayed CubeLift
+info: CubeLift.lean:42:0: 'Korselt.Almost.Window.val_relation' depends on axioms: [propext, Quot.sound]
+ℹ [1288/1647] Replayed NoWrap
+info: NoWrap.lean:64:0: 'Korselt.Almost.Window.lifted_points' depends on axioms: [propext, Quot.sound]
+info: NoWrap.lean:65:0: 'Korselt.Almost.Window.lift_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1290/1647] Replayed WindowSum
+warning: WindowSum.lean: imports `Mathlib.Data.Int.Interval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowSum.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: WindowSum.lean:52:0: 'Korselt.Almost.Window.cube_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1291/1647] Replayed VolumePrefix
+info: VolumePrefix.lean:37:0: 'Korselt.Almost.Window.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9056/9187] Replayed Parallelogram
+info: Parallelogram.lean:55:0: 'Korselt.Almost.one_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9057/9187] Replayed SmoothCube
+info: SmoothCube.lean:58:0: 'Korselt.Almost.smooth_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9058/9187] Replayed OffsetMean
+info: OffsetMean.lean:42:0: 'Korselt.Almost.offset_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9059/9187] Replayed OffsetReplace
+info: OffsetReplace.lean:32:0: 'Korselt.Almost.replace_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9060/9187] Replayed CenteredExpansion
+info: CenteredExpansion.lean:59:0: 'Korselt.Almost.Window.center_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9061/9187] Replayed OmegaConteggio
+warning: OmegaConteggio.lean: imports `Mathlib.Data.Nat.PrimeFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OmegaConteggio.lean: imports `Mathlib.Data.Nat.Factorization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OmegaConteggio.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OmegaConteggio.lean: imports `Mathlib.Data.Fintype.CardEmbedding` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OmegaConteggio.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OmegaConteggio.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OmegaConteggio.lean: imports `Mathlib.Analysis.SpecialFunctions.Exponential` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9062/9187] Replayed SommaInversiPrimi
+warning: SommaInversiPrimi.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SommaInversiPrimi.lean: imports `Mathlib.NumberTheory.Harmonic.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9063/9187] Replayed EsponenteOmega
+warning: EsponenteOmega.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: EsponenteOmega.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9065/9187] Replayed Weighted
+warning: Weighted.lean: imports `Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Weighted.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Weighted.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Weighted.lean:90:0: 'Korselt.Selection.mass_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted.lean:91:0: 'Korselt.Selection.mandatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted.lean:92:0: 'Korselt.Selection.weighted_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weighted.lean:93:0: 'Korselt.Selection.hit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9066/9187] Replayed Sparse
+info: Sparse.lean:116:0: 'Korselt.Selection.upper_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sparse.lean:117:0: 'Korselt.Selection.sparse_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9067/9187] Replayed Damping
+warning: Damping.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Damping.lean:81:0: 'Korselt.Selection.more_than' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Damping.lean:82:0: 'Korselt.Selection.single_damping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Damping.lean:83:0: 'Korselt.Selection.damping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Damping.lean:84:0: 'Korselt.Selection.error_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9068/9187] Replayed ExtendCharacters
+warning: ExtendCharacters.lean: imports `Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ExtendCharacters.lean:34:0: 'Korselt.Almost.extend_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9069/9187] Replayed SparseTails
+warning: SparseTails.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SparseTails.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SparseTails.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SparseTails.lean:53:0: 'Korselt.Almost.low_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseTails.lean:54:0: 'Korselt.Almost.high_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SparseTails.lean:55:0: 'Korselt.Almost.gen_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9071/9187] Replayed Korselt.Base
+warning: Korselt/Base.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Korselt/Base.lean:178:0: 'Korselt.even_of_odd_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/Base.lean:179:0: 'Korselt.not_isAB_neg1_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/Base.lean:180:0: 'Korselt.isAB_11_30_102' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/Base.lean:181:0: 'Korselt.isWilliams_9_231' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9072/9187] Replayed StrongProducts
+info: StrongProducts.lean:116:0: 'Korselt.Almost.mod_transfer' depends on axioms: [propext, Quot.sound]
+info: StrongProducts.lean:117:0: 'Korselt.Almost.Pool.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9073/9187] Replayed CountProducts
+info: CountProducts.lean:65:0: 'Korselt.Almost.Pool.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CountProducts.lean:66:0: 'Korselt.Almost.no_double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9074/9187] Replayed Draw
+info: Draw.lean:66:0: 'Korselt.Almost.Draw.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9075/9187] Replayed Transfer
+info: Transfer.lean:76:0: 'Korselt.Almost.finite_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transfer.lean:77:0: @finite_transfer : ∀ {Y l u X : ℕ} {z m v w b E target : ℝ},
+  0 < m →
+    ∀ (B : ℕ → ℝ),
+      ↑(#(Icc 1 Y)) * m - b ≤ ∑ a ∈ Icc 1 Y, B a →
+        ∑ a ∈ Icc 1 Y, B a ^ 2 ≤ ↑(#(Icc 1 Y)) * m ^ 2 + v →
+          ∑ a ∈ Icc 1 Y, |logMass Y a z - B a| ≤ w →
+            4 * m * w + 16 * (v + 2 * m * b) ≤ E * m ^ 2 →
+              ∀ (Q : ℕ → ℕ),
+                Set.InjOn Q ↑(Icc 1 Y) →
+                  (∀ a ∈ Icc 1 Y, Eligible Y a z m → Nonempty (Draw Y a (Q a) X l u target)) →
+                    ∃ G V,
+                      G ⊆ Icc 1 Y ∧
+                        ↑(#(Icc 1 Y \ G)) ≤ E ∧
+                          (↑G).PairwiseDisjoint V ∧ ∀ a ∈ G, target ≤ ↑(#(V a)) ∧ ∀ n ∈ V a, Capped Y a (Q a) X l u n
+ℹ [9076/9187] Replayed Reservoir
+info: Reservoir.lean:55:0: 'Korselt.Almost.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Reservoir.lean:56:0: 'Korselt.Almost.many_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9077/9187] Replayed PrimeRemainder
+warning: PrimeRemainder.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: PrimeRemainder.lean:58:0: 'Korselt.Almost.power_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9078/9187] Replayed BandToCube
+info: BandToCube.lean:77:0: 'Korselt.Almost.band_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BandToCube.lean:78:0: 'Korselt.Almost.band_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9079/9187] Replayed PrefixDifference
+info: PrefixDifference.lean:57:0: 'Korselt.Almost.Window.subtract_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9080/9187] Replayed ErrorModel
+info: ErrorModel.lean:39:0: 'Korselt.Almost.powers_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9081/9187] Replayed ModelBridge
+info: ModelBridge.lean:37:0: 'Korselt.Almost.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9082/9187] Replayed InitialCompare
+info: InitialCompare.lean:48:0: 'Korselt.Almost.Window.initial_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9083/9187] Replayed BandBaseline
+info: BandBaseline.lean:64:0: 'Korselt.Almost.baseline_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9084/9187] Replayed BandReplacement
+info: BandReplacement.lean:53:0: 'Korselt.Almost.band_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9085/9187] Replayed AlmostWindow
+info: AlmostWindow.lean:69:0: 'Korselt.Almost.upper_rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlmostWindow.lean:70:0: 'Korselt.Almost.lower_from_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AlmostWindow.lean:71:0: @lower_from_inputs : ∀ {z : ℕ → ℝ} {c τ η : ℝ} (H : Model z c),
+  Tendsto (scale τ) atTop atTop →
+    DrawSupply z c τ η →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∀ᶠ (X : ℕ) in atTop,
+            ∃ G Q V,
+              G ⊆ Icc 1 (scale τ X) ∧
+                ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                  (↑G).PairwiseDisjoint V ∧
+                    ∀ a ∈ G,
+                      ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                        ∀ n ∈ V a, Capped (scale τ X) a (Q a) X (low τ (scale τ X)) (high τ (scale τ X)) n
+ℹ [9086/9187] Replayed FourierTransfer
+info: FourierTransfer.lean:72:0: 'Korselt.Almost.hit_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FourierTransfer.lean:73:0: 'Korselt.Almost.pooled_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FourierTransfer.lean:74:0: @pooled_count : ∀ {ι G : Type} [inst : Fintype ι] [DecidableEq ι] [inst_2 : AddCommGroup G] [DecidableEq G]
+  [inst_4 : Fintype G] {Y a q X l u m : ℕ} {P : Finset ℕ} {M : ℕ},
+  Pool Y a q P →
+    ∀ (p : ι → ℕ),
+      Function.Injective p →
+        (∀ (i : ι), p i ∈ P) →
+          ∀ (g : ι → G) (bit : G →+ ZMod 2) (unit : G →+ Additive (ZMod M)ˣ),
+            (∀ (i : ι), bit (g i) = 1) →
+              (∀ (i : ι), ↑(Additive.toMul (unit (g i))) = ↑(p i)) →
+                modulus q a = ↑M →
+                  0 < l →
+                    q * (3 * Y) ^ u ≤ X →
+                      ∀ {ρ x y gap : ℝ},
+                        ρ ∈ Set.Icc 0 1 →
+                          0 < x →
+                            x ≤ 1 →
+                              1 ≤ y →
+                                (∀ (ψ : AddChar G ℂ), ψ ≠ 0 → gap ≤ loss (fun x => ρ) g ψ) →
+                                  ↑(Fintype.card G) * Real.exp (-gap) +
+                                        ↑(Fintype.card G) *
+                                          (gen (fun x => ρ) univ x / x ^ (l - 1) +
+                                              gen (fun x => ρ) univ y / y ^ (u + 1) +
+                                            ↑m * ρ ^ l) <
+                                      1 →
+                                    ∃ V, m < #V ∧ ∀ n ∈ V, Capped Y a q X l u n
+ℹ [9087/9187] Replayed SharpWindow
+info: SharpWindow.lean:51:0: 'Korselt.Almost.sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpWindow.lean:52:0: 'Korselt.Almost.upper_for_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpWindow.lean:53:0: 'Korselt.Almost.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpWindow.lean:54:0: sharp_upper : ∀ (τ ε : ℝ),
+  0 < τ → 0 < ε → ∀ᶠ (X : ℕ) in atTop, ↑(#(Omega22.molti X (low τ (scale τ X)))) ≤ ↑X ^ (1 - τ + ε)
+info: SharpWindow.lean:55:0: @sandwich : ∀ {z : ℕ → ℝ} {c τ η : ℝ},
+  0 < τ →
+    0 < η →
+      ∀ (H : Model z c),
+        DrawSupply z c τ η →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∀ᶠ (X : ℕ) in atTop,
+                ∃ G Q V,
+                  G ⊆ Icc 1 (scale τ X) ∧
+                    ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                      (↑G).PairwiseDisjoint V ∧
+                        ∀ a ∈ G,
+                          ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                            ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                              ∀ n ∈ V a, Capped (scale τ X) a (Q a) X (low τ (scale τ X)) (high τ (scale τ X)) n
+info: SharpWindow.lean:56:0: 'Korselt.Almost.mean_shift_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpWindow.lean:57:0: 'Korselt.Almost.pooled_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpWindow.lean:58:0: 'Korselt.Almost.finite_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpWindow.lean:59:0: 'Omega22.conteggio_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpWindow.lean:60:0: 'Omega22.esponente_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9088/9187] Replayed LowerHeight
+info: LowerHeight.lean:92:0: 'Korselt.Almost.log_scale_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LowerHeight.lean:93:0: 'Korselt.Almost.large_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LowerHeight.lean:94:0: @large_values : ∀ {τ : ℝ},
+  0 < τ →
+    ∀ (ε : ℝ),
+      0 < ε → ∀ᶠ (X : ℕ) in atTop, ∀ (a q u n : ℕ), Capped (scale τ X) a q X (low τ (scale τ X)) u n → ↑X ^ (1 - ε) ≤ ↑n
+info: LowerHeight.lean:95:0: 'Korselt.Almost.Capped.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9089/9187] Replayed SpectralWindow
+info: SpectralWindow.lean:108:0: 'Korselt.Almost.Spectral.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralWindow.lean:109:0: 'Korselt.Almost.spectral_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralWindow.lean:110:0: @spectral_sandwich : ∀ {z : ℕ → ℝ} {c τ η : ℝ},
+  0 < τ →
+    0 < η →
+      ∀ (H : Model z c),
+        SpectralSupply z c τ η →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∀ᶠ (X : ℕ) in atTop,
+                ∃ G Q V,
+                  G ⊆ Icc 1 (scale τ X) ∧
+                    ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                      (↑G).PairwiseDisjoint V ∧
+                        ∀ a ∈ G,
+                          ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                            ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                              ∀ n ∈ V a,
+                                ↑X ^ (1 - η) ≤ ↑n ∧
+                                  Capped (scale τ X) a (Q a) X (low τ (scale τ X)) (high τ (scale τ X)) n
+ℹ [9090/9187] Replayed DensitaWilliams
+info: DensitaWilliams.lean:288:0: 'Korselt.Almost.Densita.densita_247_limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DensitaWilliams.lean:289:0: 'Korselt.Almost.Densita.densita_limite' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9091/9187] Replayed ExactWindow
+info: ExactWindow.lean:53:0: 'Korselt.Almost.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactWindow.lean:54:0: 'Korselt.Almost.toModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactWindow.lean:55:0: 'Korselt.Almost.exact_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9092/9187] Replayed ExactTransfer
+info: ExactTransfer.lean:66:0: 'Korselt.Almost.exact_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactTransfer.lean:67:0: @exact_sandwich : ∀ {z : ℕ → ℝ} {c τ η : ℝ},
+  0 < τ →
+    0 < η →
+      ∀ (H : Model z c),
+        InnerSupply z c τ η →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∀ᶠ (X : ℕ) in atTop,
+                ∃ G Q V,
+                  G ⊆ Icc 1 (scale τ X) ∧
+                    ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                      (↑G).PairwiseDisjoint V ∧
+                        ∀ a ∈ G,
+                          ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                            ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                              ∀ n ∈ V a,
+                                ↑X ^ (1 - η) ≤ ↑n ∧
+                                  |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                      1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                    Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X)) (exactHigh τ (scale τ X)) n
+ℹ [9093/9187] Replayed AltezzaCertificato
+info: AltezzaCertificato.lean:209:0: 'Korselt.Almost.Altezza.altezza_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9094/9187] Replayed PrunedSupply
+info: PrunedSupply.lean:97:0: 'Korselt.Almost.inner_of_pruned' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9095/9187] Replayed InnerDensity
+info: InnerDensity.lean:119:0: 'Korselt.Almost.Densita.inner_247' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9096/9187] Replayed JoinedWilliams
+info: JoinedWilliams.lean:38:0: 'Korselt.Almost.joined_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JoinedWilliams.lean:39:0: 'Korselt.Almost.joined_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JoinedWilliams.lean:40:0: @joined_count : ∀ {c τ η θ C : ℝ},
+  0 < τ →
+    τ < 1 →
+      θ < τ →
+        0 < c →
+          UniformCube rWeight →
+            SmoothMoments (level θ) c rWeight →
+              PrunedSupply (level θ) c τ η θ C →
+                0 < η →
+                  ∀ (ε : ℝ),
+                    0 < ε →
+                      ∀ᶠ (X : ℕ) in atTop,
+                        ∃ G Q V,
+                          G ⊆ Icc 1 (scale τ X) ∧
+                            ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                              (↑G).PairwiseDisjoint V ∧
+                                ∀ a ∈ G,
+                                  ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                    ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                      ∀ n ∈ V a,
+                                        ↑X ^ (1 - η) ≤ ↑n ∧
+                                          |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                              1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                            Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                              (exactHigh τ (scale τ X)) n
+info: JoinedWilliams.lean:41:0: @joined_density : ∀ {c τ η θ C : ℝ},
+  247 / 250 < τ →
+    0 < η →
+      τ + η < 1 →
+        θ < τ →
+          0 < c →
+            UniformCube rWeight →
+              SmoothMoments (level θ) c rWeight →
+                PrunedSupply (level θ) c τ η θ C →
+                  Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9097/9187] Replayed WheelSplit
+info: WheelSplit.lean:36:0: 'Korselt.Almost.split_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9098/9187] Replayed LocalMoments
+info: LocalMoments.lean:63:0: 'Korselt.Almost.moments_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9099/9187] Replayed PeriodMass
+info: PeriodMass.lean:73:0: 'Korselt.Almost.mass_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PeriodMass.lean:74:0: 'Korselt.Almost.period_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9100/9187] Replayed OneVariable
+info: OneVariable.lean:50:0: 'Korselt.Almost.onewheel' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9101/9187] Replayed PotaturaSottogruppi
+warning: PotaturaSottogruppi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: PotaturaSottogruppi.lean:316:0: 'Korselt.Almost.Sottogruppi.potatura' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9102/9187] Replayed CharTurns
+info: CharTurns.lean:46:0: 'Korselt.Almost.real_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9103/9187] Replayed Korselt.Ipotesi
+info: Korselt/Ipotesi.lean:82:0: 'Korselt.Ipotesi.not_liscio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/Ipotesi.lean:83:0: Korselt.Ipotesi.GRH : Prop
+info: Korselt/Ipotesi.lean:84:0: Korselt.Ipotesi.HypD : Prop
+info: Korselt/Ipotesi.lean:85:0: Korselt.Ipotesi.Stadlmann : Prop
+info: Korselt/Ipotesi.lean:86:0: Korselt.Ipotesi.SerbatoioUniforme : ℝ → Prop
+info: Korselt/Ipotesi.lean:87:0: Korselt.Ipotesi.BersaglioBaseUnica : Prop
+ℹ [9104/9187] Replayed HalfPlane
+info: HalfPlane.lean:59:0: 'Korselt.Analytic.zero_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HalfPlane.lean:60:0: 'Korselt.Analytic.holomorphic_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HalfPlane.lean:61:0: 'Korselt.Analytic.log_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9105/9187] Replayed Partial
+info: Partial.lean:59:0: 'Korselt.Analytic.integral_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Partial.lean:60:0: 'Korselt.Analytic.one_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Partial.lean:61:0: 'Korselt.Analytic.partial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9106/9187] Replayed Disk
+info: Disk.lean:59:0: 'Korselt.Analytic.derivative_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Disk.lean:60:0: 'Korselt.Analytic.L_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9107/9187] Replayed LineTwo
+info: LineTwo.lean:50:0: 'Korselt.Analytic.tail_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LineTwo.lean:51:0: 'Korselt.Analytic.line_two_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9108/9187] Replayed Continuation
+info: Continuation.lean:71:0: 'Korselt.Analytic.integral_extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9109/9187] Replayed Upper
+info: Upper.lean:25:0: 'Korselt.Analytic.L_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9110/9187] Replayed Strip
+info: Strip.lean:64:0: 'Korselt.Analytic.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Strip.lean:65:0: Korselt.Analytic.strip {m : ℕ} [NeZero m] {χ : DirichletCharacter ℂ m} (grh : Ipotesi.GRH) (hn : χ ≠ 1) {σ : ℝ}
+  (hσ : 1 / 2 < σ) (hσ1 : σ < 1) {z : ℂ} (lo : σ ≤ z.re) (hi : z.re ≤ 2) :
+  ‖deriv (LFunction χ) z / LFunction χ z‖ ≤ stripFactor σ * Real.log (8 * ↑m * (4 + |z.im|))
+ℹ [9111/9187] Replayed LogBox
+info: LogBox.lean:50:0: 'Korselt.Analytic.logBox_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBox.lean:51:0: 'Korselt.Analytic.logBox_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LogBox.lean:91:0: 'Korselt.Analytic.perron_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9112/9187] Replayed Pieces
+info: Pieces.lean:62:0: 'Korselt.Analytic.piece_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pieces.lean:63:0: 'Korselt.Analytic.piece_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pieces.lean:64:0: 'Korselt.Analytic.piece_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9113/9187] Replayed Perron
+info: Perron.lean:56:0: 'Korselt.Analytic.perron_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Perron.lean:57:0: 'Korselt.Analytic.perron_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9114/9187] Replayed Rectangle
+info: Rectangle.lean:47:0: 'Korselt.Analytic.move_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9115/9187] Replayed Korselt.MaggioranteVerticale
+warning: Korselt/MaggioranteVerticale.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Korselt/MaggioranteVerticale.lean:132:0: 'Korselt.maggiorante_puntuale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/MaggioranteVerticale.lean:133:0: 'Korselt.integrabile_potenza' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/MaggioranteVerticale.lean:134:0: 'Korselt.maggiorante_verticale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9116/9187] Replayed Weight
+info: Weight.lean:62:0: 'Korselt.Analytic.weight_holo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weight.lean:63:0: 'Korselt.Analytic.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Weight.lean:64:0: 'Korselt.Analytic.weight_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9117/9187] Replayed Shift
+info: Shift.lean:39:0: 'Korselt.Analytic.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9118/9187] Replayed HypD
+info: HypD.lean:27:0: Korselt.Analytic.hypD_of_grh (grh : Ipotesi.GRH) : Ipotesi.HypD
+info: HypD.lean:28:0: 'Korselt.Analytic.hypD_of_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9119/9187] Replayed Korselt.SommaPrimi
+info: Korselt/SommaPrimi.lean:103:0: 'Korselt.somma_sui_primi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/SommaPrimi.lean:104:0: 'Korselt.hypD_primi' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9120/9187] Replayed Korselt.PotenzeProprie
+info: Korselt/PotenzeProprie.lean:115:0: 'Korselt.potenzeProprie_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/PotenzeProprie.lean:116:0: 'Korselt.potenzeProprie_le_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/PotenzeProprie.lean:117:0: 'Korselt.hypD_primi_esplicito' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9121/9187] Replayed Korselt.PrimiDiadici
+warning: Korselt/PrimiDiadici.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Korselt/PrimiDiadici.lean:151:0: 'Korselt.centralBinom_le_diadici' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Korselt/PrimiDiadici.lean:152:0: 'Korselt.primi_diadici' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9122/9187] Replayed FiniteLCM
+warning: FiniteLCM.lean: imports `Mathlib.Data.Nat.ChineseRemainder` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteLCM.lean: imports `Mathlib.Data.Nat.Factorization.LCM` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FiniteLCM.lean:73:0: 'Korselt.Almost.liscio_limitato' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9123/9187] Replayed MergePower
+info: MergePower.lean:49:0: 'Korselt.Almost.merge_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9124/9187] Replayed FiniteCRT
+info: FiniteCRT.lean:46:0: 'Korselt.Almost.finite_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9125/9187] Replayed ColorStrong
+info: ColorStrong.lean:121:0: 'Korselt.Almost.signed_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9126/9187] Replayed SignsToPower
+info: SignsToPower.lean:35:0: 'Korselt.Almost.signs_to_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9127/9187] Replayed DyadicClass
+info: DyadicClass.lean:44:0: 'Korselt.Almost.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DyadicClass.lean:45:0: 'Korselt.Almost.extra_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9128/9187] Replayed CommonClass
+info: CommonClass.lean:65:0: 'Korselt.Almost.common_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CommonClass.lean:66:0: @common_class : ∀ {a Y w B : ℕ},
+  0 < a →
+    a ≤ Y →
+      ∀ (P : Finset ℕ),
+        P.Nonempty →
+          (∀ p ∈ P, Nat.Prime p ∧ 2 * Y < p ∧ p ≤ 3 * Y) →
+            (∀ p ∈ P, ∀ t ∈ (Bp a p).primeFactors, t ≤ B) →
+              (∀ p ∈ P, #(p - a).primeFactors + #(p + a).primeFactors ≤ w) →
+                ∃ T ⊆ P,
+                  #P ≤ (Nat.log 2 (4 * Y) + 1) ^ 2 * (2 ^ w * #T) ∧
+                    ∃ L g,
+                      0 < L ∧
+                        L ≤ (12 * Y ^ 2) ^ B ∧
+                          g.Coprime L ∧
+                            (∀ p ∈ T, Bp a p ∣ L) ∧ ∀ (q : ℕ), Nat.Prime q → 3 * Y < q → q ≡ g [MOD L] → Pool Y a q T
+ℹ [9129/9187] Replayed EntropyScale
+info: EntropyScale.lean:36:0: 'Korselt.Almost.entropy_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9130/9187] Replayed AtomCost
+info: AtomCost.lean:31:0: 'Korselt.Almost.atom_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9131/9187] Replayed BudgetLog
+info: BudgetLog.lean:38:0: 'Korselt.Almost.budget_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9132/9187] Replayed MixingData
+info: MixingData.lean:90:0: 'Korselt.Almost.Mixing.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9133/9187] Replayed MixingTransfer
+info: MixingTransfer.lean:55:0: 'Korselt.Almost.count_of_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixingTransfer.lean:56:0: 'Korselt.Almost.density_of_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixingTransfer.lean:57:0: @count_of_mixing : ∀ {c τ η θ C : ℝ},
+  0 < τ →
+    τ < 1 →
+      θ < τ →
+        τ + η < 1 →
+          0 < c →
+            UniformCube rWeight →
+              SmoothMoments (level θ) c rWeight →
+                MixingSupply (level θ) c τ η θ C →
+                  0 < η →
+                    ∀ (ε : ℝ),
+                      0 < ε →
+                        ∀ᶠ (X : ℕ) in atTop,
+                          ∃ G Q V,
+                            G ⊆ Icc 1 (scale τ X) ∧
+                              ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                (↑G).PairwiseDisjoint V ∧
+                                  ∀ a ∈ G,
+                                    ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                      ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                        ∀ n ∈ V a,
+                                          ↑X ^ (1 - η) ≤ ↑n ∧
+                                            |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                              Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                (exactHigh τ (scale τ X)) n
+info: MixingTransfer.lean:58:0: @density_of_mixing : ∀ {c τ η θ C : ℝ},
+  247 / 250 < τ →
+    0 < η →
+      τ + η < 1 →
+        θ < τ →
+          0 < c →
+            UniformCube rWeight →
+              SmoothMoments (level θ) c rWeight →
+                MixingSupply (level θ) c τ η θ C →
+                  Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9134/9187] Replayed ChooseAux
+info: ChooseAux.lean:65:0: 'Korselt.Almost.distinct_reps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ChooseAux.lean:66:0: 'Korselt.Almost.mix_of_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9135/9187] Replayed Endpoint
+info: Endpoint.lean:34:0: 'Korselt.Almost.count_of_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:35:0: 'Korselt.Almost.density_of_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Endpoint.lean:36:0: @count_of_options : ∀ {c τ η θ C : ℝ},
+  0 < τ →
+    τ < 1 →
+      θ < τ →
+        τ + η < 1 →
+          0 < c →
+            UniformCube rWeight →
+              SmoothMoments (level θ) c rWeight →
+                Options (level θ) c τ η θ C →
+                  0 < η →
+                    ∀ (ε : ℝ),
+                      0 < ε →
+                        ∀ᶠ (X : ℕ) in atTop,
+                          ∃ G Q V,
+                            G ⊆ Icc 1 (scale τ X) ∧
+                              ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                (↑G).PairwiseDisjoint V ∧
+                                  ∀ a ∈ G,
+                                    ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                      ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                        ∀ n ∈ V a,
+                                          ↑X ^ (1 - η) ≤ ↑n ∧
+                                            |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                              Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                (exactHigh τ (scale τ X)) n
+info: Endpoint.lean:37:0: @density_of_options : ∀ {c τ η θ C : ℝ},
+  247 / 250 < τ →
+    0 < η →
+      τ + η < 1 →
+        θ < τ →
+          0 < c →
+            UniformCube rWeight →
+              SmoothMoments (level θ) c rWeight →
+                Options (level θ) c τ η θ C → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9136/9187] Replayed SupplyClass
+info: SupplyClass.lean:86:0: 'Korselt.Almost.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SupplyClass.lean:87:0: @compatible : ∀ {c z : ℝ} {a Y : ℕ},
+  a ∈ Icc 1 Y →
+    0 < c →
+      Eligible Y a z (c * ↑Y) →
+        ∀ (k : ℕ),
+          ∃ T ⊆ supply Y a z,
+            ∃ w L g,
+              (2 ^ w) ^ k ≤ ((2 ^ k) ^ 2 ^ k) ^ 2 * (8 * (2 * Y) ^ 2) ∧
+                #(supply Y a z) ≤ (Nat.log 2 (4 * Y) + 1) ^ 2 * (2 ^ w * #T) ∧
+                  0 < L ∧
+                    L ≤ (12 * Y ^ 2) ^ ⌊z⌋₊ ∧
+                      g.Coprime L ∧
+                        (∀ p ∈ T, Bp a p ∣ L) ∧ ∀ (q : ℕ), Nat.Prime q → 3 * Y < q → q ≡ g [MOD L] → Pool Y a q T
+ℹ [9137/9187] Replayed Progressions
+info: Progressions.lean:42:0: 'Korselt.Almost.options_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9138/9187] Replayed ClassCount
+info: ClassCount.lean:133:0: 'Korselt.Almost.progressions_of_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClassCount.lean:134:0: 'Korselt.Almost.class_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9139/9187] Replayed CutPrimes
+info: CutPrimes.lean:186:0: 'Korselt.Almost.twist_on_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CutPrimes.lean:187:0: 'Korselt.Almost.massaPrimi_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9140/9187] Replayed ClassError
+info: ClassError.lean:78:0: 'Korselt.Almost.cuts_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9141/9187] Replayed ClassSize
+info: ClassSize.lean:34:0: 'Korselt.Almost.size_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9142/9187] Replayed ClassLawGRH
+info: ClassLawGRH.lean:78:0: 'Korselt.Almost.class_law_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClassLawGRH.lean:79:0: 'Korselt.Almost.progressions_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClassLawGRH.lean:80:0: class_law_grh : Ipotesi.GRH → ∀ {θ : ℝ}, 0 < θ → ClassLaw θ (classConst θ)
+⚠ [9143/9187] Replayed IncrociParita
+warning: IncrociParita.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: IncrociParita.lean:367:0: 'Korselt.Almost.Incroci.prune_prima' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IncrociParita.lean:368:0: 'Korselt.Almost.Incroci.prima_disuguaglianza' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9144/9187] Replayed WideBand
+info: WideBand.lean:70:0: 'Korselt.Almost.wide_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WideBand.lean:71:0: 'Korselt.Almost.wide_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9145/9187] Replayed WidePrune
+info: WidePrune.lean:47:0: 'Korselt.Almost.wide_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9146/9187] Replayed ScartoNonUnita
+info: ScartoNonUnita.lean:156:0: 'Korselt.Almost.Scarto.meta_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ScartoNonUnita.lean:157:0: 'Korselt.Almost.Scarto.scarto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9147/9187] Replayed ColorSmall
+info: ColorSmall.lean:54:0: 'Korselt.Almost.small_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ColorSmall.lean:55:0: 'Korselt.Almost.color_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9148/9187] Replayed ReservoirSize
+info: ReservoirSize.lean:33:0: 'Korselt.Almost.reservoir_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9149/9187] Replayed UnitMix
+info: UnitMix.lean:30:0: 'Korselt.Almost.prune_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9150/9187] Replayed WideError
+info: WideError.lean:64:0: 'Korselt.Almost.conductor_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WideError.lean:65:0: 'Korselt.Almost.cube_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9151/9187] Replayed WideGRH
+info: WideGRH.lean:28:0: 'Korselt.Almost.wide_bound_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9152/9187] Replayed RowCap
+info: RowCap.lean:32:0: 'Korselt.Almost.row_cap_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9153/9187] Replayed AmbientRows
+info: AmbientRows.lean:75:0: 'Korselt.Almost.outer_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AmbientRows.lean:76:0: 'Korselt.Almost.label_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9154/9187] Replayed ChoosePruned
+info: ChoosePruned.lean:36:0: 'Korselt.Almost.choose_pruned' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9155/9187] Replayed TurnLoss
+info: TurnLoss.lean:48:0: 'Korselt.Almost.sum_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TurnLoss.lean:49:0: 'Korselt.Almost.turn_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9156/9187] Replayed Generated
+info: Generated.lean:36:0: 'Korselt.Almost.nontrivial_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9157/9187] Replayed GeneratedLoss
+info: GeneratedLoss.lean:34:0: 'Korselt.Almost.loss_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9158/9187] Replayed MakeMix
+info: MakeMix.lean:64:0: 'Korselt.Almost.group_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MakeMix.lean:65:0: 'Korselt.Almost.mkMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9159/9187] Replayed CapChoice
+info: CapChoice.lean:68:0: 'Korselt.Almost.radius_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CapChoice.lean:69:0: 'Korselt.Almost.cap_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CapChoice.lean:70:0: 'Korselt.Almost.poly_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9160/9187] Replayed EnoughGap
+info: EnoughGap.lean:46:0: 'Korselt.Almost.enough_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9161/9187] Replayed Closing
+info: Closing.lean:34:0: 'Korselt.Almost.count_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Closing.lean:35:0: 'Korselt.Almost.density_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Closing.lean:36:0: @count_of_estimates : ∀ {c τ η θ C : ℝ} {k : ℕ},
+  0 < τ →
+    τ < 1 →
+      θ < τ →
+        τ + η < 1 →
+          0 < c →
+            UniformCube rWeight →
+              SmoothMoments (level θ) c rWeight →
+                Progressions θ C →
+                  Pruning c τ η θ C k →
+                    0 < η →
+                      ∀ (ε : ℝ),
+                        0 < ε →
+                          ∀ᶠ (X : ℕ) in atTop,
+                            ∃ G Q V,
+                              G ⊆ Icc 1 (scale τ X) ∧
+                                ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                  (↑G).PairwiseDisjoint V ∧
+                                    ∀ a ∈ G,
+                                      ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                        ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                          ∀ n ∈ V a,
+                                            ↑X ^ (1 - η) ≤ ↑n ∧
+                                              |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                  1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                                Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                  (exactHigh τ (scale τ X)) n
+info: Closing.lean:37:0: @density_of_estimates : ∀ {c τ η θ C : ℝ} {k : ℕ},
+  247 / 250 < τ →
+    0 < η →
+      τ + η < 1 →
+        θ < τ →
+          0 < c →
+            UniformCube rWeight →
+              SmoothMoments (level θ) c rWeight →
+                Progressions θ C →
+                  Pruning c τ η θ C k → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9162/9187] Replayed FourBounds
+info: FourBounds.lean:35:0: 'Korselt.Almost.count_from_four_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FourBounds.lean:36:0: 'Korselt.Almost.density_from_four_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FourBounds.lean:37:0: @count_from_four_bounds : ∀ {c τ η θ C : ℝ} {k : ℕ},
+  0 < τ →
+    τ < 1 →
+      θ < τ →
+        τ + η < 1 →
+          0 < c →
+            UniformCube rWeight →
+              SmoothMoments (level θ) c rWeight →
+                ClassLaw θ C →
+                  Pruning c τ η θ C k →
+                    0 < η →
+                      ∀ (ε : ℝ),
+                        0 < ε →
+                          ∀ᶠ (X : ℕ) in atTop,
+                            ∃ G Q V,
+                              G ⊆ Icc 1 (scale τ X) ∧
+                                ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                  (↑G).PairwiseDisjoint V ∧
+                                    ∀ a ∈ G,
+                                      ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                        ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                          ∀ n ∈ V a,
+                                            ↑X ^ (1 - η) ≤ ↑n ∧
+                                              |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                  1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                                Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                  (exactHigh τ (scale τ X)) n
+info: FourBounds.lean:38:0: @density_from_four_bounds : ∀ {c τ η θ C : ℝ} {k : ℕ},
+  247 / 250 < τ →
+    0 < η →
+      τ + η < 1 →
+        θ < τ →
+          0 < c →
+            UniformCube rWeight →
+              SmoothMoments (level θ) c rWeight →
+                ClassLaw θ C →
+                  Pruning c τ η θ C k → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9163/9187] Replayed LocalConclusion
+info: LocalConclusion.lean:35:0: 'Korselt.Almost.count_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalConclusion.lean:36:0: 'Korselt.Almost.density_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalConclusion.lean:37:0: @count_local : ∀ {c τ η θ C : ℝ} {k : ℕ},
+  0 < τ →
+    τ < 1 →
+      θ < τ →
+        τ + η < 1 →
+          0 < c →
+            UniformCube rWeight →
+              LocalLimits (level θ) c →
+                ClassLaw θ C →
+                  Pruning c τ η θ C k →
+                    0 < η →
+                      ∀ (ε : ℝ),
+                        0 < ε →
+                          ∀ᶠ (X : ℕ) in atTop,
+                            ∃ G Q V,
+                              G ⊆ Icc 1 (scale τ X) ∧
+                                ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                  (↑G).PairwiseDisjoint V ∧
+                                    ∀ a ∈ G,
+                                      ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                        ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                          ∀ n ∈ V a,
+                                            ↑X ^ (1 - η) ≤ ↑n ∧
+                                              |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                  1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                                Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                  (exactHigh τ (scale τ X)) n
+info: LocalConclusion.lean:38:0: @density_local : ∀ {c τ η θ C : ℝ} {k : ℕ},
+  247 / 250 < τ →
+    0 < η →
+      τ + η < 1 →
+        θ < τ →
+          0 < c →
+            UniformCube rWeight →
+              LocalLimits (level θ) c →
+                ClassLaw θ C →
+                  Pruning c τ η θ C k → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9164/9187] Replayed ThreeInputs
+info: ThreeInputs.lean:18:0: 'Korselt.Almost.prune_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThreeInputs.lean:19:0: def Korselt.Ipotesi.GRH : Prop :=
+∀ (N : ℕ) [inst : NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ),
+  0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+info: ThreeInputs.lean:49:0: 'Korselt.Almost.count_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThreeInputs.lean:50:0: 'Korselt.Almost.density_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThreeInputs.lean:51:0: @count_three : ∀ {c τ η θ β : ℝ},
+  0 < τ →
+    τ < 1 →
+      θ < τ →
+        τ + η < 1 →
+          0 < c →
+            UniformCube rWeight →
+              LocalLimits (level θ) c →
+                Ipotesi.GRH →
+                  0 < θ →
+                    θ ≤ β →
+                      β < 1 →
+                        UnitMix τ η θ (classConst θ) β →
+                          0 < η →
+                            ∀ (ε : ℝ),
+                              0 < ε →
+                                ∀ᶠ (X : ℕ) in atTop,
+                                  ∃ G Q V,
+                                    G ⊆ Icc 1 (scale τ X) ∧
+                                      ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                        (↑G).PairwiseDisjoint V ∧
+                                          ∀ a ∈ G,
+                                            ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                              ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                                ∀ n ∈ V a,
+                                                  ↑X ^ (1 - η) ≤ ↑n ∧
+                                                    |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                        1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                                      Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                        (exactHigh τ (scale τ X)) n
+info: ThreeInputs.lean:52:0: @density_three : ∀ {c τ η θ β : ℝ},
+  247 / 250 < τ →
+    0 < η →
+      τ + η < 1 →
+        θ < τ →
+          0 < c →
+            UniformCube rWeight →
+              LocalLimits (level θ) c →
+                Ipotesi.GRH →
+                  0 < θ →
+                    θ ≤ β →
+                      β < 1 →
+                        UnitMix τ η θ (classConst θ) β →
+                          Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9165/9187] Replayed AfterClassLaw
+info: AfterClassLaw.lean:27:0: 'Korselt.Almost.units_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AfterClassLaw.lean:56:0: 'Korselt.Almost.count_after_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AfterClassLaw.lean:57:0: 'Korselt.Almost.density_after_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AfterClassLaw.lean:58:0: @count_after_law : ∀ {c τ η θ β : ℝ},
+  0 < τ →
+    τ < 1 →
+      θ < τ →
+        τ + η < 1 →
+          0 < c →
+            UniformCube rWeight →
+              LocalLimits (level θ) c →
+                Ipotesi.GRH →
+                  0 < θ →
+                    1 / 2 + θ < β →
+                      β < 1 →
+                        BoundedMix τ η θ (classConst θ) β →
+                          0 < η →
+                            ∀ (ε : ℝ),
+                              0 < ε →
+                                ∀ᶠ (X : ℕ) in atTop,
+                                  ∃ G Q V,
+                                    G ⊆ Icc 1 (scale τ X) ∧
+                                      ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                        (↑G).PairwiseDisjoint V ∧
+                                          ∀ a ∈ G,
+                                            ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                              ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                                ∀ n ∈ V a,
+                                                  ↑X ^ (1 - η) ≤ ↑n ∧
+                                                    |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                        1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                                      Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                        (exactHigh τ (scale τ X)) n
+info: AfterClassLaw.lean:59:0: @density_after_law : ∀ {c τ η θ β : ℝ},
+  247 / 250 < τ →
+    0 < η →
+      τ + η < 1 →
+        θ < τ →
+          0 < c →
+            UniformCube rWeight →
+              LocalLimits (level θ) c →
+                Ipotesi.GRH →
+                  0 < θ →
+                    1 / 2 + θ < β →
+                      β < 1 →
+                        BoundedMix τ η θ (classConst θ) β →
+                          Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9166/9187] Replayed StimeMixing
+info: StimeMixing.lean:190:0: 'Korselt.Almost.Stime.stime_mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9167/9187] Replayed BoundedMix
+info: BoundedMix.lean:40:0: 'Korselt.Almost.bounded_mix_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9168/9187] Replayed TwoAnalyticInputs
+info: TwoAnalyticInputs.lean:31:0: 'Korselt.Almost.pruning_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoAnalyticInputs.lean:32:0: pruning_grh : Ipotesi.GRH →
+  ∀ {c θ τ η : ℝ}, 0 < c → 0 < θ → θ < 1 / 2 → θ < τ → 0 < η → τ + η < 1 → ∃ k, Pruning c τ η θ (classConst θ) k
+info: TwoAnalyticInputs.lean:61:0: 'Korselt.Almost.count_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoAnalyticInputs.lean:62:0: 'Korselt.Almost.density_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoAnalyticInputs.lean:63:0: @count_analytic : ∀ {c τ η θ : ℝ},
+  0 < τ →
+    τ < 1 →
+      θ < τ →
+        τ + η < 1 →
+          0 < c →
+            UniformCube rWeight →
+              LocalLimits (level θ) c →
+                Ipotesi.GRH →
+                  0 < θ →
+                    θ < 1 / 2 →
+                      0 < η →
+                        ∀ (ε : ℝ),
+                          0 < ε →
+                            ∀ᶠ (X : ℕ) in atTop,
+                              ∃ G Q V,
+                                G ⊆ Icc 1 (scale τ X) ∧
+                                  ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                    (↑G).PairwiseDisjoint V ∧
+                                      ∀ a ∈ G,
+                                        ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                          ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                            ∀ n ∈ V a,
+                                              ↑X ^ (1 - η) ≤ ↑n ∧
+                                                |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                    1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                                  Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                    (exactHigh τ (scale τ X)) n
+info: TwoAnalyticInputs.lean:64:0: @density_analytic : ∀ {c τ η θ : ℝ},
+  247 / 250 < τ →
+    0 < η →
+      τ + η < 1 →
+        θ < τ →
+          0 < c →
+            UniformCube rWeight →
+              LocalLimits (level θ) c →
+                Ipotesi.GRH →
+                  0 < θ → θ < 1 / 2 → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9169/9187] Replayed DirectFibres
+info: DirectFibres.lean:81:0: 'Korselt.Almost.inner_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DirectFibres.lean:82:0: 'Korselt.Almost.exact_from_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9170/9187] Replayed OneSupply
+info: OneSupply.lean:44:0: 'Korselt.Almost.supply_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneSupply.lean:45:0: @supply_one : ∀ {z : ℕ → ℝ} {ρ : ℝ}, 0 < ρ → ρ ≤ 1 → UniformCube rWeight → SmoothCube z ρ → AlmostSupply z (ρ ^ 2 / 2)
+ℹ [9171/9187] Replayed OddCube
+info: OddCube.lean:43:0: 'Korselt.Almost.third_eq_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9172/9187] Replayed FriablePass
+info: FriablePass.lean:55:0: 'Korselt.Almost.Window.friable_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9173/9187] Replayed FibreDensity
+info: FibreDensity.lean:119:0: 'Korselt.Almost.Densita.fibres_247' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FibreDensity.lean:130:0: 'Korselt.Almost.density_from_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FibreDensity.lean:131:0: density_from_fibres : Ipotesi.GRH →
+  ∀ {θ c : ℝ},
+    0 < c →
+      0 < θ →
+        θ < 1 / 2 → AlmostSupply (level θ) c → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9174/9187] Replayed FibreCounting
+info: FibreCounting.lean:21:0: 'Korselt.Almost.count_from_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FibreCounting.lean:22:0: 'Korselt.Almost.density_from_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FibreCounting.lean:23:0: 'Korselt.Almost.supply_of_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FibreCounting.lean:24:0: count_from_fibres : Ipotesi.GRH →
+  ∀ {θ c τ η : ℝ},
+    0 < c →
+      0 < θ →
+        θ < 1 / 2 →
+          θ < τ →
+            0 < η →
+              τ + η < 1 →
+                AlmostSupply (level θ) c →
+                  ∀ (ε : ℝ),
+                    0 < ε →
+                      ∀ᶠ (X : ℕ) in atTop,
+                        ∃ G Q V,
+                          G ⊆ Icc 1 (scale τ X) ∧
+                            ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                              (↑G).PairwiseDisjoint V ∧
+                                ∀ a ∈ G,
+                                  ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                    ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                      ∀ n ∈ V a,
+                                        ↑X ^ (1 - η) ≤ ↑n ∧
+                                          |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                              1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                            Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                              (exactHigh τ (scale τ X)) n
+info: FibreCounting.lean:25:0: density_from_fibres : Ipotesi.GRH →
+  ∀ {θ c : ℝ},
+    0 < c →
+      0 < θ →
+        θ < 1 / 2 → AlmostSupply (level θ) c → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+info: FibreCounting.lean:26:0: @supply_of_analytic : ∀ {θ c : ℝ}, 0 < c → UniformCube rWeight → LocalLimits (level θ) c → AlmostSupply (level θ) c
+ℹ [9175/9187] Replayed CubeConclusion
+info: CubeConclusion.lean:30:0: 'Korselt.Almost.cube_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CubeConclusion.lean:31:0: 'Korselt.Almost.cube_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CubeConclusion.lean:32:0: cube_density : Ipotesi.GRH →
+  ∀ {θ ρ : ℝ},
+    0 < θ →
+      θ < 1 / 2 →
+        0 < ρ →
+          ρ ≤ 1 →
+            UniformCube rWeight →
+              SmoothOdd (level θ) ρ → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+info: CubeConclusion.lean:33:0: cube_count : Ipotesi.GRH →
+  ∀ {θ ρ τ η : ℝ},
+    0 < θ →
+      θ < 1 / 2 →
+        θ < τ →
+          0 < η →
+            τ + η < 1 →
+              0 < ρ →
+                ρ ≤ 1 →
+                  UniformCube rWeight →
+                    SmoothOdd (level θ) ρ →
+                      ∀ (ε : ℝ),
+                        0 < ε →
+                          ∀ᶠ (X : ℕ) in atTop,
+                            ∃ G Q V,
+                              G ⊆ Icc 1 (scale τ X) ∧
+                                ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                  (↑G).PairwiseDisjoint V ∧
+                                    ∀ a ∈ G,
+                                      ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                        ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                          ∀ n ∈ V a,
+                                            ↑X ^ (1 - η) ≤ ↑n ∧
+                                              |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                  1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                                Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                  (exactHigh τ (scale τ X)) n
+ℹ [9176/9187] Replayed IntegerConclusion
+info: IntegerConclusion.lean:65:0: 'Korselt.Almost.Window.integer_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerConclusion.lean:66:0: 'Korselt.Almost.Window.integer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerConclusion.lean:67:0: integer_density : Ipotesi.GRH →
+  ∀ {θ ρ : ℝ},
+    0 < θ →
+      θ < 1 / 2 →
+        0 < ρ →
+          ρ ≤ 1 →
+            InitialU3 rWeight →
+              FriableForms (level θ) ρ → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+info: IntegerConclusion.lean:68:0: integer_count : Ipotesi.GRH →
+  ∀ {θ ρ τ η : ℝ},
+    0 < θ →
+      θ < 1 / 2 →
+        θ < τ →
+          0 < η →
+            τ + η < 1 →
+              0 < ρ →
+                ρ ≤ 1 →
+                  InitialU3 rWeight →
+                    FriableForms (level θ) ρ →
+                      ∀ (ε : ℝ),
+                        0 < ε →
+                          ∀ᶠ (X : ℕ) in atTop,
+                            ∃ G Q V,
+                              G ⊆ Icc 1 (scale τ X) ∧
+                                ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                                  (↑G).PairwiseDisjoint V ∧
+                                    ∀ a ∈ G,
+                                      ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                        ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                          ∀ n ∈ V a,
+                                            ↑X ^ (1 - η) ≤ ↑n ∧
+                                              |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                                  1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                                Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                                  (exactHigh τ (scale τ X)) n
+info: IntegerConclusion.lean:69:0: 'Korselt.Almost.Window.integer_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9177/9187] Replayed SparseSize
+info: SparseSize.lean:32:0: 'Korselt.Almost.sparse_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9178/9187] Replayed SparsePruning
+info: SparsePruning.lean:30:0: 'Korselt.Almost.sparse_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9179/9187] Replayed SparseExponents
+info: SparseExponents.lean:39:0: 'Korselt.Almost.sparse_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9180/9187] Replayed RichOptions
+info: RichOptions.lean:46:0: 'Korselt.Almost.rich_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9181/9187] Replayed RichTransfer
+info: RichTransfer.lean:99:0: 'Korselt.Almost.sparse_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RichTransfer.lean:100:0: 'Korselt.Almost.exact_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9182/9187] Replayed SparseDensity
+info: SparseDensity.lean:119:0: 'Korselt.Almost.Densita.sparse_247' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9183/9187] Replayed NearFull
+info: NearFull.lean:35:0: 'Korselt.Almost.count_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NearFull.lean:36:0: 'Korselt.Almost.density_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NearFull.lean:37:0: count_near : Ipotesi.GRH →
+  ∀ {θ τ η : ℝ},
+    0 < θ →
+      θ < 1 / 2 →
+        θ < τ →
+          0 < η →
+            τ + η < 1 →
+              NearFull θ →
+                ∀ (ε : ℝ),
+                  0 < ε →
+                    ∀ᶠ (X : ℕ) in atTop,
+                      ∃ G Q V,
+                        G ⊆ Icc 1 (scale τ X) ∧
+                          ↑(#(Icc 1 (scale τ X) \ G)) ≤ ε * ↑(scale τ X) ∧
+                            (↑G).PairwiseDisjoint V ∧
+                              ∀ a ∈ G,
+                                ↑X ^ (1 - τ - η) ≤ ↑(#(V a)) ∧
+                                  ↑(#(V a)) ≤ ↑X ^ (1 - τ + η) ∧
+                                    ∀ n ∈ V a,
+                                      ↑X ^ (1 - η) ≤ ↑n ∧
+                                        |↑(#n.primeFactors) - 1 - ↑(scale τ X) ^ τ| ≤
+                                            1 / log ↑(scale τ X) * ↑(scale τ X) ^ τ ∧
+                                          Capped (scale τ X) a (Q a) X (exactLow τ (scale τ X))
+                                            (exactHigh τ (scale τ X)) n
+info: NearFull.lean:38:0: density_threshold : Ipotesi.GRH →
+  ∀ {θ : ℝ},
+    0 < θ →
+      θ < 1 / 2 →
+        ∃ α,
+          0 < α ∧
+            α < 1 ∧ (SparseFibre (level θ) α → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1))
+ℹ [9184/9187] Replayed Threshold999
+info: Threshold999.lean:53:0: 'Korselt.Almost.density_999' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Threshold999.lean:54:0: density_999 : Ipotesi.GRH →
+  SparseFibre (level (12 / 25)) (999 / 1000) → Tendsto (fun N => ↑(#(Densita.good (247 / 250) N)) / ↑N) atTop (nhds 1)
+ℹ [9185/9187] Replayed SupplyBridge
+info: SupplyBridge.lean:41:0: 'Korselt.Almost.near_of_almost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SupplyBridge.lean:42:0: 'Korselt.Almost.sparse_of_almost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9186/9187] Replayed IntegerResult
+info: IntegerResult.lean:4:0: 'Omega22.conteggio_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:5:0: 'Omega22.esponente_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:6:0: 'Korselt.Almost.sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:7:0: 'Korselt.Almost.count_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:8:0: 'Korselt.Almost.density_999' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:9:0: 'Korselt.Almost.count_from_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:10:0: 'Korselt.Almost.density_from_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:11:0: 'Korselt.Almost.cube_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:12:0: 'Korselt.Almost.cube_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:13:0: 'Korselt.Almost.Window.integer_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:14:0: 'Korselt.Almost.Window.integer_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IntegerResult.lean:15:0: 'Korselt.Almost.Window.integer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9187 jobs).
+error: Const does not match between challenge and target 'Korselt.Almost.modulus'
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Omega22.conteggio_omega, Omega22.esponente_omega, Korselt.Almost.sharp_upper, Korselt.Almost.count_near, Korselt.Almost.density_999, Korselt.Almost.count_from_fibres, Korselt.Almost.density_from_fibres, Korselt.Almost.cube_density, Korselt.Almost.cube_count, Korselt.Almost.Window.integer_supply, Korselt.Almost.Window.integer_density, Korselt.Almost.Window.integer_count, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from IntegerResult

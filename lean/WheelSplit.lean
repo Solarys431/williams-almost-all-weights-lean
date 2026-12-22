@@ -1,4 +1,8 @@
-import JoinedWilliams
+module
+
+public import JoinedWilliams
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

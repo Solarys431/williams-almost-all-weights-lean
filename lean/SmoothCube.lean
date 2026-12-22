@@ -1,4 +1,8 @@
-import Parallelogram
+module
+
+public import Parallelogram
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

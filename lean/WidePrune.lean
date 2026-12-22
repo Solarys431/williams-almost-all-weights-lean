@@ -1,4 +1,8 @@
-import WideBand
+module
+
+public import WideBand
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Incroci Finset Real

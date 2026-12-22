@@ -1,4 +1,8 @@
-import AmbientRows
+module
+
+public import AmbientRows
+
+@[expose] public section
 open Finset Real
 noncomputable section
 namespace Korselt.Almost

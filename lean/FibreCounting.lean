@@ -1,4 +1,8 @@
-import FibreDensity
+module
+
+public import FibreDensity
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

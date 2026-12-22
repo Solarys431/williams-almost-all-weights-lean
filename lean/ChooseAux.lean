@@ -1,5 +1,9 @@
-import MixingTransfer
-import FiniteCRT
+module
+
+public import MixingTransfer
+public import FiniteCRT
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

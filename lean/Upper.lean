@@ -1,4 +1,8 @@
-import Continuation
+module
+
+public import Continuation
+
+@[expose] public section
 set_option autoImplicit false
 noncomputable section
 namespace Korselt.Analytic

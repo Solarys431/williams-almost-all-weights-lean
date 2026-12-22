@@ -1,4 +1,8 @@
-import MeanCube
+module
+
+public import MeanCube
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 set_option autoImplicit false

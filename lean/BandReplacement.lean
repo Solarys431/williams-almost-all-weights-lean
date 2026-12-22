@@ -1,4 +1,8 @@
-import BandBaseline
+module
+
+public import BandBaseline
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

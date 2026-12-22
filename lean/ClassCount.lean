@@ -1,4 +1,8 @@
-import Progressions
+module
+
+public import Progressions
+
+@[expose] public section
 /- Character inversion reused from our Frequencies.lean, without its GRH infrastructure. -/
 noncomputable section
 namespace Korselt.Almost

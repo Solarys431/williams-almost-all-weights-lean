@@ -1,4 +1,8 @@
-import OffsetMean
+module
+
+public import OffsetMean
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

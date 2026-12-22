@@ -1,5 +1,9 @@
-import CountProducts
-import Moments
+module
+
+public import CountProducts
+public import Moments
+
+@[expose] public section
 
 /-! Quantitative transfer from a fixed scale. The moment, mixing and
 height estimates are inputs. This does not assume the size of any fibre. -/

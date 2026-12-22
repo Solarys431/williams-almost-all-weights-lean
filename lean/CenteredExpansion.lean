@@ -1,4 +1,8 @@
-import WindowSum
+module
+
+public import WindowSum
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

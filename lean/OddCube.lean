@@ -1,4 +1,8 @@
-import OneSupply
+module
+
+public import OneSupply
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

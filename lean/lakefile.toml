@@ -22,9 +22,3 @@ name = "MinusSign"
 
 [[lean_lib]]
 name = "MinusPower"
-
-[[lean_lib]]
-name = "SpecDirichlet"
-
-[[lean_lib]]
-name = "SpecSupply"

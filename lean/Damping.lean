@@ -1,5 +1,9 @@
-import Sparse
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Sparse
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 /-! Spectral damping and a finite lower bound on the number of good subsets. -/
 set_option autoImplicit false

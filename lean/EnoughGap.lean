@@ -1,4 +1,8 @@
-import CapChoice
+module
+
+public import CapChoice
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

@@ -1,4 +1,8 @@
-import BandToCube
+module
+
+public import BandToCube
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

@@ -1,4 +1,8 @@
-import SharpWindow
+module
+
+public import SharpWindow
+
+@[expose] public section
 
 set_option autoImplicit false
 noncomputable section

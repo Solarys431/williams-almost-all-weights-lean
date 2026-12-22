@@ -1,4 +1,8 @@
-import CubeVertices
+module
+
+public import CubeVertices
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

@@ -1,5 +1,9 @@
-import ScartoNonUnita
-import ClassLawGRH
+module
+
+public import ScartoNonUnita
+public import ClassLawGRH
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

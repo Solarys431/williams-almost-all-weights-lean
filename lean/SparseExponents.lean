@@ -1,4 +1,8 @@
-import SparsePruning
+module
+
+public import SparsePruning
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

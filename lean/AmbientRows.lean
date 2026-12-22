@@ -1,5 +1,9 @@
-import CharTurns
-import RowCap
+module
+
+public import CharTurns
+public import RowCap
+
+@[expose] public section
 namespace Korselt.Almost
 noncomputable section
 set_option autoImplicit false

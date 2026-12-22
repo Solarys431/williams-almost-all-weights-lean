@@ -1,5 +1,9 @@
-import ClassLawGRH
-import IncrociParita
+module
+
+public import ClassLawGRH
+public import IncrociParita
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset Filter Real
 noncomputable section

@@ -1,4 +1,8 @@
-import DyadicClass
+module
+
+public import DyadicClass
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset
 set_option autoImplicit false

@@ -1,4 +1,8 @@
-import ReservoirSize
+module
+
+public import ReservoirSize
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset Filter Real
 noncomputable section

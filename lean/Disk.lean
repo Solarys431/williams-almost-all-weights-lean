@@ -1,4 +1,8 @@
-import HalfPlane
+module
+
+public import HalfPlane
+
+@[expose] public section
 
 /-! A logarithmic-derivative estimate independent of the choice of branch. -/
 set_option autoImplicit false

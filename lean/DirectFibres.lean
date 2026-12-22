@@ -1,4 +1,8 @@
-import TwoAnalyticInputs
+module
+
+public import TwoAnalyticInputs
+
+@[expose] public section
 
 noncomputable section
 namespace Korselt.Almost

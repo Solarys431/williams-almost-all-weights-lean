@@ -1,4 +1,8 @@
-import SparseSize
+module
+
+public import SparseSize
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset Filter Real
 noncomputable section

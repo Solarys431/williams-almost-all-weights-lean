@@ -1,4 +1,8 @@
-import DensitaWilliams
+module
+
+public import DensitaWilliams
+
+@[expose] public section
 
 set_option autoImplicit false
 

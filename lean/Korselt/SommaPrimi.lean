@@ -2,7 +2,11 @@
 Strato 2: dalla stima (D) sulla somma di von Mangoldt alla somma sui soli primi.
 Le potenze superiori dei primi si scartano: ciascuna pesa al più `(log x)²`, e si contano a parte.
 -/
-import Korselt.Ipotesi
+module
+
+public import Korselt.Ipotesi
+
+@[expose] public section
 
 set_option autoImplicit false
 

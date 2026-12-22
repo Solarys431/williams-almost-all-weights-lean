@@ -1,5 +1,9 @@
-import ModelBridge
-import DensitaWilliams
+module
+
+public import ModelBridge
+public import DensitaWilliams
+
+@[expose] public section
 
 noncomputable section
 namespace Korselt.Almost

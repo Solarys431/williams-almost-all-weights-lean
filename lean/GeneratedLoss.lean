@@ -1,5 +1,9 @@
-import Generated
-import MixingData
+module
+
+public import Generated
+public import MixingData
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Sottogruppi Finset Real Korselt.Selection

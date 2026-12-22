@@ -2,7 +2,11 @@
 Strato 2, solo ENUNCIATI: le ipotesi analitiche e i bersagli, come proposizioni. Nessuna è dimostrata qui.
 Lettura indipendente di Claude Fable 5.2, da confrontare con quella di Astra (18 dicembre 2026).
 -/
-import Korselt.Base
+module
+
+public import Korselt.Base
+
+@[expose] public section
 
 set_option autoImplicit false
 

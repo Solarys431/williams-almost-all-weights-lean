@@ -1,4 +1,8 @@
-import SpectralWindow
+module
+
+public import SpectralWindow
+
+@[expose] public section
 
 set_option autoImplicit false
 

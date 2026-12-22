@@ -1,9 +1,13 @@
-import Moments
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.Group.Equiv.Basic
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Positivity
+module
+
+public import Moments
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.Group.Equiv.Basic
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 noncomputable section
 namespace Korselt.Almost

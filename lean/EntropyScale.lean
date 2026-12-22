@@ -1,4 +1,8 @@
-import ExactWindow
+module
+
+public import ExactWindow
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset Filter Real
 set_option autoImplicit false

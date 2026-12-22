@@ -1,4 +1,8 @@
-import CutPrimes
+module
+
+public import CutPrimes
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

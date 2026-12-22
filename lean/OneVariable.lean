@@ -1,5 +1,9 @@
-import BandReplacement
-import PeriodMass
+module
+
+public import BandReplacement
+public import PeriodMass
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

@@ -1,5 +1,9 @@
-import JoinedWilliams
-import MixingData
+module
+
+public import JoinedWilliams
+public import MixingData
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

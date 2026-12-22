@@ -7,7 +7,11 @@ Per `σ > 1/2` e `m ≥ 1`:
 la funzione a destra è integrabile su ℝ, e quindi l'integrale di quella a sinistra è al più `C · log (2m)`
 con `C` che non dipende da `m` (qui nemmeno da `σ`). Nessuna ipotesi analitica.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 set_option autoImplicit false
 

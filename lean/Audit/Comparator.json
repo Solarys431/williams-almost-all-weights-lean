@@ -1,10 +1,83 @@
 {
-  "version": "0.11",
-  "utc": "2026-12-22",
-  "platform": "Debian 13.8 aarch64",
-  "command": "lake comparator --config comparator.json --paranoid",
-  "positive_exit": 0,
-  "clean": true,
+  "scope": "Module port of 0.11, local Linux verification only. Not a Palomar preflight or registration.",
+  "vm": "Debian 13.8 ARM64, 4 CPUs, 10 GiB, Lean 4.35.0, Git 2.56.1, bubblewrap 0.12.0",
+  "external_network": "down before project transfer",
+  "fresh_project_build": true,
+  "source_manifest_sha256": "bd9a44e726b7f1f287e58173aa7094f3c1be324c6264e5fde66fca23961d06e4",
+  "inputs": 150,
+  "header_count": 144,
+  "closure_size": 140,
+  "positive_start_utc": "2026-12-22T15:40:13Z",
+  "positive": {
+    "task": "positive2",
+    "args": [
+      "lake",
+      "comparator",
+      "--config",
+      "comparator.json",
+      "--paranoid"
+    ],
+    "exit": 0,
+    "seconds": 504,
+    "sha256": "e8b9ecf1b8a373313f8fbd556ec19fb76c7fe95a536953582eee9dd5b0a445e9",
+    "matched": [
+      "Lean paranoid kernel accepts the solution",
+      "lean4lean kernel accepts the solution",
+      "nanoda kernel accepts the solution",
+      "con-leche kernel accepts the solution",
+      "con-ron kernel accepts the solution",
+      "Lean default kernel accepts the solution"
+    ]
+  },
+  "tests": [
+    {
+      "task": "badSign",
+      "args": [
+        "lake",
+        "comparator",
+        "--config",
+        "MinusSign.json"
+      ],
+      "exit": 1,
+      "seconds": 93,
+      "sha256": "9b14fe96deda70497b0a0736692bb90d0261b0343a5396b44d7191c4e27b4eea",
+      "matched": [
+        "Const does not match between challenge and target 'Korselt.Almost.modulus'"
+      ]
+    },
+    {
+      "task": "badPower",
+      "args": [
+        "lake",
+        "comparator",
+        "--config",
+        "MinusPower.json"
+      ],
+      "exit": 1,
+      "seconds": 77.1,
+      "sha256": "fbe5131051e0590bb3e6c7a371db5d37b4dca2f84dd3eb7559b134fb5cc26cc7",
+      "matched": [
+        "Challenge and solution theorem statement do not match: 'Korselt.Almost.sharp_upper'"
+      ]
+    },
+    {
+      "task": "sanity",
+      "args": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "Audit/Sanity.lean"
+      ],
+      "exit": 0,
+      "seconds": 4.8,
+      "sha256": "30c5054cafa363c262c18a118f72e2636336b85086a67228749b1baf51af5eaf",
+      "matched": [
+        "depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  ],
   "targets": [
     "Omega22.conteggio_omega",
     "Omega22.esponente_omega",
@@ -19,36 +92,10 @@
     "Korselt.Almost.Window.integer_density",
     "Korselt.Almost.Window.integer_count"
   ],
-  "kernels": [
-    "Lean paranoid kernel accepts the solution",
-    "lean4lean kernel accepts the solution",
-    "nanoda kernel accepts the solution",
-    "con-leche kernel accepts the solution",
-    "con-ron kernel accepts the solution",
-    "Lean default kernel accepts the solution"
-  ],
-  "source_manifest": "2d62511f17de7f11b79665e26f6a86378858b248e5f6c5ff69d8cf0bb1f9dd71  SOURCES.sha256",
-  "negative": {
-    "MinusPower": {
-      "exit": 1,
-      "rejection": [
-        "error: Challenge and solution theorem statement do not match: 'Korselt.Almost.sharp_upper'"
-      ]
-    },
-    "MinusSign": {
-      "exit": 1,
-      "rejection": [
-        "error: Const does not match between challenge and target 'Korselt.Almost.modulus'"
-      ]
-    }
-  },
-  "sha256": [
-    "ecbf02bf77ee7760c47bc0c2f694fc9863485da0ff08e8443b15e23acf8b3751  linux11.log",
-    "2f7c776cf89302b47c01a7fa70e1aeba72799e195722106dd020b1cff12af243  badSign.log",
-    "f4d230dec0d423406a5aabef9070c281beee1441cfc412549114683c3a33968e  badPower.log",
-    "3bf12664554afb8b71ff56e5f36e4785c4b5086ee490fee03d0cb4dfba6797f2  Sanity.lean"
-  ],
-  "interval_seconds": 713,
-  "network": "external interface down before transfer; no IPv4 or IPv6 main routes, no TCP listener or shared directory",
-  "temporary_guest_removed": true
+  "assumptions": "The principal lower results require explicit analytic hypotheses and Dirichlet GRH; see formalization.yaml.",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }

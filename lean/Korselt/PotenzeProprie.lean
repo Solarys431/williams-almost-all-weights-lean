@@ -2,7 +2,11 @@
 Strato 2: le potenze di primi non prime fino a `x` sono al più `√x · log₂ x`.
 Chiude il termine d'errore di `somma_sui_primi_le`.
 -/
-import Korselt.SommaPrimi
+module
+
+public import Korselt.SommaPrimi
+
+@[expose] public section
 
 set_option autoImplicit false
 

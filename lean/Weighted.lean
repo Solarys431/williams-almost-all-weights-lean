@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! Independent Bernoulli subset selection, extending the unweighted
 argument of Falsario.Conteggio. No prime-distribution assumptions. -/
@@ -84,7 +88,7 @@ theorem hit_lower (r : ι → ℝ) (g : ι → G) (w : G) :
   refine sum_le_sum fun ψ _ => ?_
   have hψ := (abs_le.mp (Complex.abs_re_le_norm (ψ (-w) *
     ∏ i, ((r i : ℂ) * ψ (g i) + (1 - (r i : ℂ)))))).1
-  rw [norm_mul, ψ.norm_apply, one_mul, norm_prod] at hψ
+  rw [norm_mul, ψ.norm_apply, one_mul, norm_prod, Complex.mul_re] at hψ
   exact hψ
 
 #print axioms mass_total

@@ -1,5 +1,9 @@
-import RowCap
-import ThreeInputs
+module
+
+public import RowCap
+public import ThreeInputs
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

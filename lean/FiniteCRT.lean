@@ -1,4 +1,8 @@
-import MergePower
+module
+
+public import MergePower
+
+@[expose] public section
 namespace Korselt.Almost
 open Finset
 set_option autoImplicit false

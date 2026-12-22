@@ -1,4 +1,8 @@
-import WheelSplit
+module
+
+public import WheelSplit
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

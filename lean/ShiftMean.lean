@@ -1,4 +1,8 @@
-import Cube
+module
+
+public import Cube
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

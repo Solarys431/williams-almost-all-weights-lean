@@ -1,4 +1,8 @@
-import SupplyClass
+module
+
+public import SupplyClass
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real

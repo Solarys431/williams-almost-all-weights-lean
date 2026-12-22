@@ -1,6 +1,10 @@
-import VolumePrefix
-import PrefixDifference
-import ModelBridge
+module
+
+public import VolumePrefix
+public import PrefixDifference
+public import ModelBridge
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset

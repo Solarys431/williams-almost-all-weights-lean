@@ -1,4 +1,8 @@
-import Draw
+module
+
+public import Draw
+
+@[expose] public section
 
 /-! Composition of first and second moments with the finite selection step.
 The assumptions below are inputs, not declarations of the analytic theorems. -/
@@ -18,7 +22,7 @@ def logMass (Y a : ℕ) (z : ℝ) : ℝ :=
   ∑ p ∈ supply Y a z, Real.log p
 
 def Eligible (Y a : ℕ) (z m : ℝ) : Prop :=
-  m/2 ≤ ((supply Y a z).card:ℝ)*Real.log (3*Y:ℕ)
+  m / ((2 : ℕ) : ℝ) ≤ ((supply Y a z).card:ℝ)*Real.log (3*Y:ℕ)
 
 theorem mass_to_supply {Y a : ℕ} {z m : ℝ} (h : m/2 ≤ logMass Y a z) :
     Eligible Y a z m := by

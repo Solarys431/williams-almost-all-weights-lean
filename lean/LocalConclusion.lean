@@ -1,5 +1,9 @@
-import FourBounds
-import LocalMoments
+module
+
+public import FourBounds
+public import LocalMoments
+
+@[expose] public section
 noncomputable section
 namespace Korselt.Almost
 open Finset Filter Real
