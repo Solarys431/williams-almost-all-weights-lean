@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the paper and identify the exact revision of the Lean companion."
+title: "Counting Williams numbers for almost all weights: Lean companion"
+type: software
+authors:
+  - family-names: Cappello
+    given-names: Daniele
+version: "0.11.0"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Williams numbers
+  - smooth numbers
+  - analytic number theory
+abstract: >-
+  Partial formalization. The upper bound for integers with a specified
+  number of prime factors is unconditional. The lower bound has explicit
+  analytic hypotheses in addition to Dirichlet GRH.
+preferred-citation:
+  type: generic
+  title: "Counting Williams numbers for almost all weights"
+  authors:
+    - family-names: Cappello
+      given-names: Daniele
+  year: 2026
+  version: "0.11"
+  url: "https://hexagonmath.org/2612.06002v1"

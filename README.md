@@ -1,0 +1,109 @@
+<h1 align="center">
+  <img src="artwork/williams.webp" width="100%" alt="Williams Numbers: two mirrored families of gold arcs on midnight blue">
+</h1>
+
+<p align="center">
+  <strong>Daniele Cappello</strong><br>
+  <em>Counting Williams numbers for almost all weights</em><br>
+  With UNICO/NOUS, the research framework designed and directed by the author
+</p>
+
+<p align="center">
+  <strong><a href="paper/williams.pdf">English paper (PDF)</a></strong> &nbsp;·&nbsp;
+  <strong><a href="paper/williams_it.pdf">Articolo in italiano (PDF)</a></strong> &nbsp;·&nbsp;
+  <a href="https://hexagonmath.org/2612.06002v1">Hexagon 2612.06002v1</a>
+</p>
+
+<p align="center">
+  <a href="IntegerSpec.lean#L215">Statements</a> &nbsp;·&nbsp;
+  <a href="IntegerConclusion.lean#L13">Proofs</a> &nbsp;·&nbsp;
+  <a href="Audit/README.md">Reproduce the checks</a> &nbsp;·&nbsp;
+  <a href="Audit/Comparator.json">Linux report</a>
+</p>
+
+**How often can a composite number meet two divisibility conditions at once?**
+For a positive integer $a$, a squarefree composite $n$ different from $a$ is an
+$a$-Williams number if every prime divisor $p$ of $n$ satisfies both
+
+$$
+p-a \mid n-a, \qquad p+a \mid n+a.
+$$
+
+> **Preprint 0.11 · 22 December 2026 · Partial formalization**<br>
+> The paper assumes GRH for Dirichlet $L$-functions. Lean verifies the lower
+> bound with additional analytic inputs. The Linux Comparator accepted all
+> twelve submitted statements, **not** a deduction of the lower bound from GRH alone.
+
+## What is counted
+
+Fix $0<\tau<1$. For a large integer $X$, the paper considers the weights from
+$1$ through
+
+$$
+Y=\left\lfloor\left(\frac{\tau\log X}{\log\log X}\right)^{1/\tau}\right\rfloor.
+$$
+
+For all but $o(Y)$ of these weights the paper constructs disjoint families,
+each containing $X^{1-\tau+o(1)}$ integers $n\le X$. Each prime divisor satisfies
+$p>a$ and the stronger condition $p^2-a^2\mid n-p$. The number of distinct
+prime factors is odd and lies in a window around $1+Y^\tau$.
+
+The exponent is sharp **with the lower cutoff on the number of prime factors**.
+The unrestricted count is a different question. Almost all weights need not
+include any particular one. In particular, this is not a proof for $a=1$
+or of infinitely many examples for any prescribed weight.
+
+## What Lean verifies
+
+| Question | Entry point | Inputs |
+|:--|:--|:--|
+| How many integers can have at least the required number of prime factors? | [sharp_upper](SharpWindow.lean#L14) | No analytic hypothesis |
+| Can one get a prime supply outside a negligible set of shifts? | [integer_supply](IntegerConclusion.lean#L13) | Two analytic estimates |
+| Do qualifying weights have natural density one? | [integer_density](IntegerConclusion.lean#L46) | The same two estimates and Dirichlet GRH |
+| Can one count disjoint families below a common height? | [integer_count](IntegerConclusion.lean#L51) | The same two estimates and Dirichlet GRH |
+
+Read the two estimates directly: [InitialU3](InitialCompare.lean#L14)
+controls the von Mangoldt weight on initial intervals; [FriableForms](FriablePass.lean#L14)
+concerns simultaneous smoothness on systems of integer linear forms.
+Section 2 derives the inputs from the literature, including
+[Tao and Teräväinen](https://doi.org/10.4171/JEMS/1404) and
+[Lachand](https://doi.org/10.4064/aa8153-9-2017).
+The code does not prove those estimates or import a proof of
+[Dirichlet GRH](Korselt/Ipotesi.lean#L19).
+See [Strong](StrongProducts.lean#L11), [Capped](CountProducts.lean#L10)
+and [Good](DensitaWilliams.lean#L33) for the conditions inside the conclusions.
+Section 7 explains the scope and the alternative sufficient hypotheses.
+
+## Context and attribution
+
+[Echi](https://mathreports.ca/article/williams-numbers/) introduced the weighted
+question. [Bouallègue, Echi and Pinch](https://doi.org/10.1142/S1793042110002922)
+proposed a restriction on admissible weights.
+[Shunia](https://hexagonmath.org/2612.04961v2) treats weight one.
+We adapt ideas from his character argument and auxiliary-prime construction;
+we do not rely on his existence theorem.
+
+Daniele Cappello conceived and directed UNICO/NOUS and coordinated this research.
+AI systems from OpenAI and Anthropic contributed to the arguments, critical review,
+Lean development and drafting. The manuscript was primarily AI-generated.
+The contributor does not claim to have personally studied or verified the proof.
+The paper has not undergone independent human peer review. The checks do not
+establish novelty or certify the correspondence between mathematics and code.
+
+The cover, generated with OpenAI's image tool, evokes the two signs.
+It is an illustration, not a diagram of the proof.
+
+## Editions and licensing
+
+The [English source](paper/williams.tex) is the text deposited on Hexagon.
+The [Italian translation](paper/williams_it.tex) is provided for readers;
+the English text is authoritative. Cite [Hexagon 2612.06002v1](https://hexagonmath.org/2612.06002v1)
+for the paper and the exact Git revision for the formalization.
+
+The Lean project and supporting repository files are under
+[Apache-2.0](LICENSE), except for the [manuscripts](paper/README.md).
+The manuscript files in this repository are offered separately under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+The Hexagon deposit has its own [HEX 1.0 terms](https://hexagonmath.org/licenses/nonexclusive-distrib/1.0/).
+Neither repository licence covers the UNICO/NOUS research framework.
+Cited works and dependencies retain their respective licences.

@@ -1,0 +1,30 @@
+name = "AlmostWilliams"
+version = "0.11.0"
+defaultTargets = ["IntegerResult"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Almost"
+roots = ["Korselt.Base","Weighted","Sparse","Damping","Moments","MeanCube","Cube","ShiftMean","StrongProducts","CountProducts","Draw","Transfer","Reservoir","FourierTransfer","OmegaConteggio","SommaInversiPrimi","EsponenteOmega","ScaleOmega","AlmostWindow","SharpWindow","LowerHeight","SpectralWindow","PrimeRemainder","BandToCube","ErrorModel","ModelBridge","DensitaWilliams","ExactWindow","ExactTransfer","AltezzaCertificato","PrunedSupply","InnerDensity","JoinedWilliams","SparseTails","BudgetLog","EntropyScale","AtomCost","MixingData","MixingTransfer","FiniteLCM","MergePower","FiniteCRT","ChooseAux","Endpoint","ColorStrong","SignsToPower","DyadicClass","CommonClass","SupplyClass","Progressions","Closing","ClassCount","FourBounds","WheelSplit","LocalMoments","LocalConclusion","Korselt.Ipotesi","HalfPlane","Partial","Disk","LineTwo","Continuation","Upper","Strip","LogBox","Pieces","Perron","Rectangle","Korselt.MaggioranteVerticale","Weight","Shift","HypD","Korselt.SommaPrimi","Korselt.PotenzeProprie","Korselt.PrimiDiadici","ScartoNonUnita","CutPrimes","ClassError","ClassSize","ClassLawGRH","ColorSmall","ReservoirSize","UnitMix","IncrociParita","ThreeInputs","WideBand","WidePrune","WideError","WideGRH","RowCap","AfterClassLaw","ExtendCharacters","PotaturaSottogruppi","CharTurns","AmbientRows","ChoosePruned","TurnLoss","Generated","GeneratedLoss","MakeMix","CapChoice","EnoughGap","StimeMixing","BoundedMix","TwoAnalyticInputs","DirectFibres","FibreDensity","FibreCounting","SparseSize","SparsePruning","SparseExponents","RichOptions","RichTransfer","SparseDensity","NearFull","Threshold999","SupplyBridge","ShiftBox","Parallelogram","SmoothCube","OffsetMean","OffsetReplace","BandBaseline","BandReplacement","PeriodMass","OneVariable","OneSupply","OddCube","CubeConclusion","CubeVertices","CubeLift","NoWrap","WindowSum","CenteredExpansion","FriablePass","PrefixDifference","VolumePrefix","InitialCompare","IntegerConclusion"]
+
+[[lean_lib]]
+name = "IntegerResult"
+
+[[lean_lib]]
+name = "IntegerSpec"
+
+[[lean_lib]]
+name = "MinusSign"
+
+[[lean_lib]]
+name = "MinusPower"
+
+[[lean_lib]]
+name = "SpecDirichlet"
+
+[[lean_lib]]
+name = "SpecSupply"

@@ -1,0 +1,24 @@
+{
+  "challenge_module": "IntegerSpec",
+  "solution_module": "IntegerResult",
+  "theorem_names": [
+    "Omega22.conteggio_omega",
+    "Omega22.esponente_omega",
+    "Korselt.Almost.sharp_upper",
+    "Korselt.Almost.count_near",
+    "Korselt.Almost.density_999",
+    "Korselt.Almost.count_from_fibres",
+    "Korselt.Almost.density_from_fibres",
+    "Korselt.Almost.cube_density",
+    "Korselt.Almost.cube_count",
+    "Korselt.Almost.Window.integer_supply",
+    "Korselt.Almost.Window.integer_density",
+    "Korselt.Almost.Window.integer_count"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

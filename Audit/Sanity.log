@@ -1,0 +1,3 @@
+'Korselt.Almost.Window.three_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Korselt.Almost.Window.full_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Korselt.Almost.Window.no_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
