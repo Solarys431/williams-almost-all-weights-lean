@@ -99,10 +99,21 @@ automation:
         wrote Lean proofs and drafted the manuscript. Research session labels
         included Astra 6.3 and Opus 5.5; these are not verified model identifiers.
         Codex prepared the module migration and submission materials.
-  notes: >-
-    Daniele Cappello conceived and directed the UNICO/NOUS research framework
-    and coordinated this project. The manuscript was primarily AI-generated.
-    He does not claim to have personally studied or verified the proof.
+  notes: |-
+    Daniele Cappello conceived and directed UNICO/NOUS, a human-led research
+    framework built on collaboration among multiple artificial intelligence systems.
+
+    He defined the research objectives, guided the lines of inquiry, coordinated
+    the mathematical exploration and encouraged repeated critical scrutiny of
+    the proposed solutions.
+
+    AI systems carried out most of the work of developing the mathematical
+    arguments, formalizing them in Lean and drafting the manuscript.
+
+    The human contribution consisted of designing the research framework and
+    directing and coordinating the project. The author does not claim to have
+    personally studied or verified the mathematical proof in full.
+
     No private prompts or correspondence are included.
 review:
   status: "self-assessed"

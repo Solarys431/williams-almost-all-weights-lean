@@ -95,10 +95,37 @@ proposed a restriction on admissible weights.
 We adapt ideas from his character argument and auxiliary-prime construction;
 we do not rely on his existence theorem.
 
-Daniele Cappello conceived and directed UNICO/NOUS and coordinated this research.
-AI systems from OpenAI and Anthropic contributed to the arguments, critical review,
-Lean development and drafting. The manuscript was primarily AI-generated.
-The contributor does not claim to have personally studied or verified the proof.
+### Human direction and AI contributions
+
+Daniele Cappello conceived and directed UNICO/NOUS, a human-led research
+framework built on collaboration among multiple artificial intelligence systems.
+
+He defined the research objectives, guided the lines of inquiry, coordinated
+the mathematical exploration and encouraged repeated critical scrutiny of
+the proposed solutions.
+
+AI systems carried out most of the work of developing the mathematical
+arguments, formalizing them in Lean and drafting the manuscript.
+
+The human contribution consisted of designing the research framework and
+directing and coordinating the project. The author does not claim to have
+personally studied or verified the mathematical proof in full.
+
+<details>
+<summary>Dichiarazione in italiano</summary>
+
+Daniele Cappello ha concepito e diretto UNICO/NOUS, un sistema di ricerca a direzione umana basato sulla collaborazione tra molteplici sistemi di intelligenza artificiale.
+
+Ha definito gli obiettivi della ricerca, orientato le linee di indagine, coordinato il processo di esplorazione matematica e promosso ripetute verifiche critiche delle soluzioni proposte.
+
+Lo sviluppo delle argomentazioni matematiche, la formalizzazione in Lean e la redazione del manoscritto sono stati svolti prevalentemente dai sistemi di intelligenza artificiale.
+
+Il contributo umano riguarda l'ideazione del sistema di ricerca, la direzione e il coordinamento del progetto. L'autore non dichiara di aver personalmente studiato o verificato integralmente la dimostrazione matematica.
+
+</details>
+
+The [formalization metadata](lean/formalization.yaml) describe the roles of
+the OpenAI and Anthropic systems used in this project.
 The paper has not undergone independent human peer review. The checks do not
 establish novelty or certify the correspondence between mathematics and code.
 
