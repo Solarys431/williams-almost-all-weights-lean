@@ -7,13 +7,15 @@ The [manifest](../lake-manifest.json) pins Mathlib and its dependencies.
 The project files were introduced after external networking was disabled.
 No project build products or proof exports were supplied.
 
-## Run from the repository root
+## Run from the Lean project directory
 
 Use an isolated Linux environment with user namespaces and bubblewrap enabled.
 Prepare the public dependencies pinned by Lake first, and start with no
-project build directory. Check each command separately.
+project build directory. From the repository root, enter `lean/` once and
+run all checks in that directory. Check each command separately.
 
 ```sh
+cd lean
 sha256sum -c SOURCES.sha256
 lake comparator --config comparator.json --paranoid
 ```
@@ -55,4 +57,4 @@ small prime supply. They do not prove the asymptotic inputs.
 The original 151 comparison inputs are unchanged. Documentation, audit
 records, artwork and paper files are not comparison inputs. The hash list
 in the JSON is relative to this Audit directory, except for the project
-source manifest, which is at the repository root.
+source manifest, which is at `lean/SOURCES.sha256` from the repository root.

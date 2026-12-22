@@ -1,6 +1,6 @@
-/.lake/
-/build/
-/tmp/
+.lake/
+build/
+tmp/
 .DS_Store
 *.olean
 *.olean.*
@@ -13,7 +13,7 @@
 *.fls
 *.fdb_latexmk
 *.log
-!Audit/*.log
+!lean/Audit/*.log
 *.export
 *.key
 *.pem

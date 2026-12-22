@@ -15,10 +15,11 @@
 </p>
 
 <p align="center">
-  <a href="IntegerSpec.lean#L215">Statements</a> &nbsp;·&nbsp;
-  <a href="IntegerConclusion.lean#L13">Proofs</a> &nbsp;·&nbsp;
-  <a href="Audit/README.md">Reproduce the checks</a> &nbsp;·&nbsp;
-  <a href="Audit/Comparator.json">Linux report</a>
+  <a href="lean/">Lean project</a> &nbsp;·&nbsp;
+  <a href="lean/IntegerSpec.lean#L215">Statements</a> &nbsp;·&nbsp;
+  <a href="lean/IntegerConclusion.lean#L13">Proofs</a> &nbsp;·&nbsp;
+  <a href="lean/Audit/README.md">Reproduce the checks</a> &nbsp;·&nbsp;
+  <a href="lean/Audit/Comparator.json">Linux report</a>
 </p>
 
 **How often can a composite number meet two divisibility conditions at once?**
@@ -57,21 +58,21 @@ or of infinitely many examples for any prescribed weight.
 
 | Question | Entry point | Inputs |
 |:--|:--|:--|
-| How many integers can have at least the required number of prime factors? | [sharp_upper](SharpWindow.lean#L14) | No analytic hypothesis |
-| Can one get a prime supply outside a negligible set of shifts? | [integer_supply](IntegerConclusion.lean#L13) | Two analytic estimates |
-| Do qualifying weights have natural density one? | [integer_density](IntegerConclusion.lean#L46) | The same two estimates and Dirichlet GRH |
-| Can one count disjoint families below a common height? | [integer_count](IntegerConclusion.lean#L51) | The same two estimates and Dirichlet GRH |
+| How many integers can have at least the required number of prime factors? | [sharp_upper](lean/SharpWindow.lean#L14) | No analytic hypothesis |
+| Can one get a prime supply outside a negligible set of shifts? | [integer_supply](lean/IntegerConclusion.lean#L13) | Two analytic estimates |
+| Do qualifying weights have natural density one? | [integer_density](lean/IntegerConclusion.lean#L46) | The same two estimates and Dirichlet GRH |
+| Can one count disjoint families below a common height? | [integer_count](lean/IntegerConclusion.lean#L51) | The same two estimates and Dirichlet GRH |
 
-Read the two estimates directly: [InitialU3](InitialCompare.lean#L14)
-controls the von Mangoldt weight on initial intervals; [FriableForms](FriablePass.lean#L14)
+Read the two estimates directly: [InitialU3](lean/InitialCompare.lean#L14)
+controls the von Mangoldt weight on initial intervals; [FriableForms](lean/FriablePass.lean#L14)
 concerns simultaneous smoothness on systems of integer linear forms.
 Section 2 derives the inputs from the literature, including
 [Tao and Teräväinen](https://doi.org/10.4171/JEMS/1404) and
 [Lachand](https://doi.org/10.4064/aa8153-9-2017).
 The code does not prove those estimates or import a proof of
-[Dirichlet GRH](Korselt/Ipotesi.lean#L19).
-See [Strong](StrongProducts.lean#L11), [Capped](CountProducts.lean#L10)
-and [Good](DensitaWilliams.lean#L33) for the conditions inside the conclusions.
+[Dirichlet GRH](lean/Korselt/Ipotesi.lean#L19).
+See [Strong](lean/StrongProducts.lean#L11), [Capped](lean/CountProducts.lean#L10)
+and [Good](lean/DensitaWilliams.lean#L33) for the conditions inside the conclusions.
 Section 7 explains the scope and the alternative sufficient hypotheses.
 
 ## Context and attribution
