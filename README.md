@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="paper/williams.pdf">English paper (PDF)</a></strong> &nbsp;·&nbsp;
-  <strong><a href="paper/williams_it.pdf">Articolo in italiano (PDF)</a></strong> &nbsp;·&nbsp;
+  <strong><a href="https://github.com/Solarys431/williams-almost-all-weights-lean/releases/download/v0.11.0/williams.pdf">English paper (PDF)</a></strong> &nbsp;·&nbsp;
+  <strong><a href="https://github.com/Solarys431/williams-almost-all-weights-lean/releases/download/v0.11.0/williams_it.pdf">Articolo in italiano (PDF)</a></strong> &nbsp;·&nbsp;
   <a href="https://hexagonmath.org/2612.06002v1">Hexagon 2612.06002v1</a>
 </p>
 
@@ -23,7 +23,7 @@
   <a href="lean/Audit/Comparator.json">Linux report</a>
 </p>
 
-*Each PDF has 12 pages. If the preview stops at page 5, use Download raw file.*
+*Both links download the full 12-page manuscripts from the release.*
 
 **How often can a composite number meet two divisibility conditions at once?**
 For a positive integer $a$, a squarefree composite $n$ different from $a$ is an
@@ -134,15 +134,16 @@ It is an illustration, not a diagram of the proof.
 
 ## Editions and licensing
 
-The [English source](paper/williams.tex) is the text deposited on Hexagon.
-The [Italian translation](paper/williams_it.tex) is provided for readers;
+The [English source](https://github.com/Solarys431/williams-almost-all-weights-lean/releases/download/v0.11.0/williams.tex) is the text deposited on Hexagon.
+The [Italian translation](https://github.com/Solarys431/williams-almost-all-weights-lean/releases/download/v0.11.0/williams_it.tex) is provided for readers;
 the English text is authoritative. Cite [Hexagon 2612.06002v1](https://hexagonmath.org/2612.06002v1)
 for the paper and the exact Git revision for the formalization.
 
-The Lean project and supporting repository files are under
-[Apache-2.0](LICENSE), except for the [manuscripts](paper/README.md).
-The manuscript files in this repository are offered separately under
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+All files in this repository snapshot are licensed under [Apache-2.0](LICENSE).
+The four manuscript files are distributed separately as
+[release attachments](https://github.com/Solarys431/williams-almost-all-weights-lean/releases/tag/v0.11.0)
+under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+They are not part of this source tree.
 The Hexagon deposit has its own [HEX 1.0 terms](https://hexagonmath.org/licenses/nonexclusive-distrib/1.0/).
-Neither repository licence covers the UNICO/NOUS research framework.
+The UNICO/NOUS research framework itself is not distributed here.
 Cited works and dependencies retain their respective licences.

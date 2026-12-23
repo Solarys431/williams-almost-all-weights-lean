@@ -29,8 +29,8 @@ sources:
     relationship: "formalizes"
     location: "https://hexagonmath.org/2612.06002v1"
     note: >-
-      Preprint 0.11, 22 December 2026. Sections 1, 2, 6 and 7; English
-      source in paper/williams.tex. Human credit is for direction and
+      Preprint 0.11, 22 December 2026. Sections 1, 2, 6 and 7.
+      The English text on Hexagon is authoritative. Human credit is for direction and
       coordination. The deposit describes the contribution as primarily
       AI-generated. The Lean reductions retain the analytic inputs in Section 7.
   - title: "Infinitely many Williams numbers"
@@ -141,8 +141,9 @@ fidelity:
     exponents and the exceptional proportion have fixed positive tolerances.
     Different selected families are disjoint, not necessarily the sets of
     all witnesses. No novelty or priority claim. No new axioms: the permitted
-    logical axioms are propext, Classical.choice and Quot.sound. Apache-2.0
-    is for the formalization; the separate manuscripts in paper/ are CC BY-NC 4.0.
+    logical axioms are propext, Classical.choice and Quot.sound.
+    The entire submitted repository snapshot is licensed under Apache-2.0.
+    The cited manuscripts are external to this snapshot.
     Section 7 describes the pre-port layout: its two helper files are now
     inlined in IntegerSpec. The formal statements mirror the solution types,
     not an independent transcription.
